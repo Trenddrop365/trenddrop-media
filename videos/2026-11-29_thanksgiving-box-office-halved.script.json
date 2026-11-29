@@ -1,0 +1,142 @@
+{
+ "topic_label": "THANKSGIVING BOX OFFICE",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {
+  "Moana 2": "Moana two",
+  "Zootopia 2": "Zootopia two",
+  "Dune: Part Three": "Dune Part Three",
+  "Avengers: Doomsday": "Avengers Doomsday"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "$425M \u2192 ~$224M",
+   "sub": "Thanksgiving at the movies, 2 years apart",
+   "media": {
+    "src": "media/sotr_dark.jpg",
+    "type": "image",
+    "credit": "Lionsgate"
+   },
+   "lines": [
+    "Why did Thanksgiving at the movies just make about half of what it made two years ago?"
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "2 DROPS IN A ROW",
+   "sub": "All films, 5-day holiday, US + Canada",
+   "bars": [
+    {
+     "label": "2024",
+     "value": 425,
+     "text": "$425M"
+    },
+    {
+     "label": "2025",
+     "value": 290,
+     "text": "$290M"
+    },
+    {
+     "label": "2026 (EST.)",
+     "value": 224,
+     "text": "~$224M"
+    }
+   ],
+   "lines": [
+    "Two years ago, Thanksgiving set a record. Four hundred twenty-five million.",
+    "Last year, two ninety. This year, about two twenty-four."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "$200M+",
+   "sub": "Sunrise on the Reaping, in 10 days",
+   "source": "TheWrap \u2022 Total Cinema",
+   "media": {
+    "src": "media/sotr_dark.jpg",
+    "type": "image",
+    "credit": "Lionsgate"
+   },
+   "lines": [
+    "And it's not the Hunger Games.",
+    "Sunrise on the Reaping passed two hundred million on Saturday."
+   ]
+  },
+  {
+   "scene": "n3",
+   "big": "THE MISSING SEQUEL",
+   "sub": "2024: Moana 2 \u2022 2025: Zootopia 2 ($156M)",
+   "media": {
+    "src": "media/zoo2.jpg",
+    "type": "image",
+    "credit": "Disney"
+   },
+   "lines": [
+    "What's missing is the big family sequel.",
+    "Two years ago, Moana 2. Last year, Zootopia 2."
+   ]
+  },
+  {
+   "scene": "n4",
+   "big": "~$34M",
+   "sub": "Hexed, 5 days \u2022 budget reportedly $200M+",
+   "media": {
+    "src": "media/hexed4.jpg",
+    "type": "image",
+    "credit": "Disney"
+   },
+   "lines": [
+    "This year, Disney bet on an original, Hexed.",
+    "A reported two hundred million dollar budget.",
+    "About thirty-four million over the holiday."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "1 MOVIE > ALL OF THEM",
+   "sub": "2026 total = studio estimates",
+   "media": {
+    "src": "media/moana2.jpg",
+    "type": "image",
+    "credit": "Disney"
+   },
+   "bars": [
+    {
+     "label": "MOANA 2 ALONE ('24)",
+     "value": 225.4,
+     "text": "$225M"
+    },
+    {
+     "label": "EVERY FILM ('26)",
+     "value": 224,
+     "text": "~$224M"
+    }
+   ],
+   "lines": [
+    "So here's the number.",
+    "Two years ago, Moana 2 alone made a bit more than every movie in theaters made this Thanksgiving, combined."
+   ]
+  },
+  {
+   "scene": "next",
+   "big": "DEC 18",
+   "sub": "Doomsday + Dune: Part Three, same night",
+   "media": {
+    "src": "media/doom1.jpg",
+    "type": "image",
+    "credit": "Marvel Studios"
+   },
+   "lines": [
+    "That puts the pressure on one night.",
+    "December eighteenth, when Avengers: Doomsday and Dune: Part Three open together."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Is the theater habit fading, or did Hollywood bring the wrong movies?"
+   ]
+  }
+ ]
+}
