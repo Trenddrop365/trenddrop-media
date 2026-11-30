@@ -1,0 +1,113 @@
+{
+ "topic_label": "GTA 6 \u2022 CYBER MONDAY",
+ "lens": "tech",
+ "voice": "af_heart",
+ "list_total": 3,
+ "countdown": true,
+ "tts_replace": {
+  "GTA 6": "GTA six",
+  "GTA 5": "GTA five",
+  "PS5": "PS five",
+  "360": "three-sixty"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "$580",
+   "sub": "cheapest new way to play GTA 6",
+   "media": {
+    "src": "/tmp/claude-0/-home-claude-trenddrop-media/1231f728-5630-5762-a3bc-e957439f88e3/scratchpad/media/gta6_d.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "note": "US list prices, Nov 30 \u00b7 game $79.99",
+   "lines": [
+    "It's Cyber Monday.",
+    "So why does the cheapest new way to play GTA 6",
+    "still cost about five hundred eighty dollars at list price?"
+   ]
+  },
+  {
+   "scene": "then",
+   "big": "$260",
+   "sub": "Xbox 360 + GTA 5, in 2013",
+   "lines": [
+    "In 2013, an Xbox 360 and GTA 5",
+    "cost about two hundred sixty.",
+    "Now? Here's the bill, game included."
+   ]
+  },
+  {
+   "scene": "3",
+   "big": "PS5 PRO",
+   "sub": "$899.99 + game = ~$980",
+   "media": {
+    "src": "/tmp/claude-0/-home-claude-trenddrop-media/1231f728-5630-5762-a3bc-e957439f88e3/scratchpad/media/pro_d.jpg",
+    "type": "image",
+    "credit": "Sony Interactive"
+   },
+   "lines": [
+    "Three. A PS5 Pro.",
+    "With the game, about nine hundred eighty dollars."
+   ]
+  },
+  {
+   "scene": "2",
+   "big": "PS5 DIGITAL",
+   "sub": "$599.99 + game = ~$680",
+   "media": {
+    "src": "/tmp/claude-0/-home-claude-trenddrop-media/1231f728-5630-5762-a3bc-e957439f88e3/scratchpad/media/ps5_d.jpg",
+    "type": "image",
+    "credit": "Sony Interactive"
+   },
+   "lines": [
+    "Two. The PS5 Digital.",
+    "About six hundred eighty. It launched at four hundred."
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "SERIES S",
+   "sub": "$499.99 + game = ~$580",
+   "media": {
+    "src": "/tmp/claude-0/-home-claude-trenddrop-media/1231f728-5630-5762-a3bc-e957439f88e3/scratchpad/media/xss_d.jpg",
+    "type": "image",
+    "credit": "Microsoft"
+   },
+   "lines": [
+    "One. The cheapest. An Xbox Series S, about five hundred eighty.",
+    "But this was Microsoft's budget console.",
+    "It launched at three hundred."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "MORE THAN 2X",
+   "sub": "US list prices, Nov 30, game included",
+   "bars": [
+    {
+     "label": "GTA 5 + Xbox 360, 2013",
+     "value": 260,
+     "text": "$260"
+    },
+    {
+     "label": "Cheapest GTA 6, 2026",
+     "value": 580,
+     "text": "$580"
+    }
+   ],
+   "lines": [
+    "After Microsoft's price hikes, the budget Xbox costs more",
+    "than the PS5 Digital did at launch.",
+    "So the cheapest GTA 6 setup costs more than two whole GTA 5 setups did."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Would you pay five-eighty to play it, or wait for a price cut?",
+    "Follow for more."
+   ]
+  }
+ ]
+}
