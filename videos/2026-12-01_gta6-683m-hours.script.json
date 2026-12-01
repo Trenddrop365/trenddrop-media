@@ -1,0 +1,108 @@
+{
+ "topic_label": "GTA 6 • FIRST 4 DAYS",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "tts_replace": {
+  "GTA 6": "GTA six",
+  "PS5s": "PS fives",
+  "PS5": "PS five"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "MORE THAN WIKIPEDIA",
+   "sub": "GTA 6 on PS5, first 4 days",
+   "media": {
+    "src": "/home/claude/work/media/rs_dock.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "PlayStation players just spent more time in GTA 6 in four days",
+    "than it took to build all of Wikipedia.",
+    "So how much more?"
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "683,000,000 HOURS",
+   "sub": "Nov 19-22 • about 78,000 years",
+   "source": "PLAYSTATION BLOG, NOV 23",
+   "media": {
+    "src": "/home/claude/work/media/ps_dark.jpg",
+    "type": "image",
+    "credit": "PlayStation / Rockstar Games"
+   },
+   "lines": [
+    "Sony's number is six hundred eighty-three million hours.",
+    "That's about seventy-eight thousand years of play,",
+    "squeezed into one long weekend."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "39 MILLION PLAYERS",
+   "sub": "17.4 hours each, on average",
+   "media": {
+    "src": "/home/claude/work/media/rs_car.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "It came from thirty-nine million different players.",
+    "Each one averaged seventeen hours.",
+    "That's more than four hours a day, every day."
+   ]
+  },
+  {
+   "scene": "n3",
+   "big": "70% OF NEW PS5s",
+   "sub": "played GTA 6 first",
+   "media": {
+    "src": "/home/claude/work/media/rs_t1.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "Sony says GTA 6 was the first game played on seventy percent of new PS5s.",
+    "Those are Sony's own numbers. Sony sells the console."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "~7X WIKIPEDIA",
+   "sub": "Wikipedia = a 2008 estimate",
+   "source": "CLAY SHIRKY 2008 • SONY 2026",
+   "media": {
+    "src": "/home/claude/work/media/rs_band.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "bars": [
+    {
+     "label": "ALL OF WIKIPEDIA (2008 EST.)",
+     "value": 100,
+     "text": "~100M HRS"
+    },
+    {
+     "label": "GTA 6 ON PS5, 4 DAYS",
+     "value": 683,
+     "text": "683M HRS"
+    }
+   ],
+   "lines": [
+    "In two thousand eight, writer Clay Shirky estimated all of Wikipedia",
+    "took about a hundred million hours of human thought.",
+    "GTA 6 players on PlayStation alone put in nearly seven times that.",
+    "In four days. And that's without Xbox."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Seventeen hours in four days.",
+    "Best weekend of the year, or the biggest time sink ever?"
+   ]
+  }
+ ]
+}
