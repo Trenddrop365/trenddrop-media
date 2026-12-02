@@ -1,0 +1,109 @@
+{
+ "topic_label": "AVENGERS: DOOMSDAY \u2022 DEC 18",
+ "lens": "movies",
+ "voice": "af_heart",
+ "list_total": 3,
+ "countdown": true,
+ "tts_replace": {
+  "Brand New Day": "Brand New Day"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "$270M",
+   "sub": "biggest forecast in tracking history",
+   "media": {
+    "src": "media/drdoom_d.jpg",
+    "type": "image",
+    "credit": "Marvel Studios"
+   },
+   "note": "Spoiler-free \u00b7 box office forecasts, not sales",
+   "lines": [
+    "Avengers: Doomsday just got the biggest opening forecast in tracking history.",
+    "So why do box office watchers think it's too low?"
+   ]
+  },
+  {
+   "scene": "stakes",
+   "big": "AT LEAST $270M",
+   "sub": "NRG tracking, 3 weeks out (Deadline)",
+   "media": {
+    "src": "media/doom2_d.jpg",
+    "type": "image",
+    "credit": "Marvel Studios"
+   },
+   "lines": [
+    "Two hundred seventy million dollars, opening weekend.",
+    "That's the National Research Group's forecast, three weeks out.",
+    "And it would only rank third."
+   ]
+  },
+  {
+   "scene": "3",
+   "big": "NO WAY HOME",
+   "sub": "$260M \u00b7 December record",
+   "media": {
+    "src": "media/nwh_d.jpg",
+    "type": "image",
+    "credit": "Sony Pictures"
+   },
+   "lines": [
+    "Three. Spider-Man: No Way Home. Two hundred sixty.",
+    "The December record. Doomsday beats it."
+   ]
+  },
+  {
+   "scene": "2",
+   "big": "ENDGAME",
+   "sub": "$357M \u00b7 2019",
+   "lines": [
+    "Two. Avengers: Endgame. Three hundred fifty-seven.",
+    "The all-time record for seven years."
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "BRAND NEW DAY",
+   "sub": "$360M \u00b7 the new record",
+   "media": {
+    "src": "media/bnd_d.jpg",
+    "type": "image",
+    "credit": "Sony Pictures"
+   },
+   "lines": [
+    "One. Spider-Man: Brand New Day, this July. Three hundred sixty.",
+    "At two seventy, the Avengers miss the top two."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "DOUBLE",
+   "sub": "Brand New Day: tracked vs actual",
+   "bars": [
+    {
+     "label": "Tracking, 3 weeks out",
+     "value": 180,
+     "text": "$180M"
+    },
+    {
+     "label": "Actual opening",
+     "value": 360,
+     "text": "$360M"
+    }
+   ],
+   "lines": [
+    "But here's the thing.",
+    "Three weeks before Brand New Day opened, the same tracker said one hundred eighty.",
+    "It opened to three sixty. Double.",
+    "That's why this forecast says at least two seventy."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Does Doomsday beat Spider-Man's three sixty? Yes or no?",
+    "Follow for more."
+   ]
+  }
+ ]
+}
