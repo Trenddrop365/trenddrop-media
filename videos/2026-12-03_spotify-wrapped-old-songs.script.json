@@ -1,0 +1,101 @@
+{
+ "topic_label": "SPOTIFY WRAPPED \u2022 2026",
+ "lens": "music",
+ "voice": "af_heart",
+ "tts_replace": {
+  "Djo": "Joe",
+  "Swim": "Swim"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "FROM 2022",
+   "sub": "Spotify's #1 song of 2026",
+   "media": {
+    "src": "media/global_d.jpg",
+    "type": "image",
+    "credit": "Spotify"
+   },
+   "note": "No music or lyrics used, for copyright",
+   "lines": [
+    "Spotify's top song of 2026 came out in 2022. Why?"
+   ]
+  },
+  {
+   "scene": "stakes",
+   "big": "8 YEARS OLD",
+   "sub": "#2 Babydoll \u00b7 2018",
+   "media": {
+    "src": "media/reverb_d.jpg",
+    "type": "image",
+    "credit": "Spotify"
+   },
+   "lines": [
+    "Number two, Babydoll? Eight years old.",
+    "And this is meant to be the sound of 2026."
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "myth",
+   "big": "2026'S HITS ARE NEW",
+   "sub": "#9 Billie Jean \u00b7 1983",
+   "source": "Spotify, Dec 2",
+   "media": {
+    "src": "media/old_d.jpg",
+    "type": "image",
+    "credit": "Spotify"
+   },
+   "lines": [
+    "Myth: this year's biggest songs are new.",
+    "Number nine worldwide is Billie Jean. From 1983."
+   ]
+  },
+  {
+   "scene": "m2",
+   "kind": "fact",
+   "big": "A FINALE DID IT",
+   "sub": "Stranger Things \u2192 UK #1",
+   "source": "Official Charts \u00b7 Slashfilm",
+   "lines": [
+    "Fact: a TV ending did it.",
+    "Djo is Joe Keery, Steve from Stranger Things.",
+    "After the finale, his 2022 song hit number one in the UK."
+   ]
+  },
+  {
+   "scene": "m3",
+   "kind": "myth",
+   "big": "COMEBACK PAYS BIEBER",
+   "sub": "stake sold in 2023, ~$200M",
+   "source": "Rolling Stone \u00b7 Fortune \u00b7 Billboard",
+   "lines": [
+    "Number four, Beauty And A Beat, is from 2012.",
+    "Bieber's Coachella set revived it.",
+    "But he sold his stake in that song in 2023.",
+    "So his share of these streams goes to the fund that bought it."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "1 OF 10",
+   "sub": "of the top 10 came out in 2026",
+   "media": {
+    "src": "media/global_d.jpg",
+    "type": "image",
+    "credit": "Spotify"
+   },
+   "lines": [
+    "Of Spotify's ten biggest songs of 2026,",
+    "just one came out in 2026. BTS's Swim."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "What's the oldest song in your Wrapped?",
+    "Follow for more."
+   ]
+  }
+ ]
+}
