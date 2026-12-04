@@ -1,0 +1,128 @@
+{
+ "topic_label": "FORTNITE • FINALE TOMORROW",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "tts_replace": {
+  "2PM": "two PM",
+  "Galactus": "Galactus"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "15.3M AT ONCE",
+   "sub": "players in one Fortnite event",
+   "media": {
+    "src": "/home/claude/media/galactus.jpg",
+    "type": "image",
+    "credit": "Epic Games / Marvel"
+   },
+   "lines": [
+    "Why did fifteen million people log in at once,",
+    "to watch Fortnite end something?"
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "4X",
+   "sub": "the biggest concert ever",
+   "bars": [
+    {
+     "label": "Rod Stewart, Rio 1994",
+     "value": 3.5,
+     "text": "3.5M"
+    },
+    {
+     "label": "Fortnite Galactus, 2020",
+     "value": 15.3,
+     "text": "15.3M"
+    }
+   ],
+   "lines": [
+    "The biggest concert in history? About three and a half million people, on a beach in Rio.",
+    "Fortnite's Galactus event had fifteen point three million. All at the same time."
+   ],
+   "source": "Guinness • Fortnite on X"
+  },
+  {
+   "scene": "now",
+   "big": "TOMORROW",
+   "sub": "Out of Time • Dec 5 • 2PM ET",
+   "media": {
+    "src": "/home/claude/media/chest.jpg",
+    "type": "image",
+    "credit": "Epic Games"
+   },
+   "lines": [
+    "And tomorrow, Fortnite takes another shot at that record.",
+    "The Chapter Seven finale, Out of Time, starts at two PM Eastern."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "6 YEARS",
+   "sub": "and still the record",
+   "bars": [
+    {
+     "label": "Travis Scott, 2020",
+     "value": 12.3,
+     "text": "12.3M"
+    },
+    {
+     "label": "Remix finale, 2024",
+     "value": 14.3,
+     "text": "14.3M"
+    },
+    {
+     "label": "Galactus, 2020",
+     "value": 15.3,
+     "text": "15.3M"
+    }
+   ],
+   "lines": [
+    "But that record is six years old.",
+    "Travis Scott's concert peaked at twelve point three million.",
+    "The Remix finale, with Snoop Dogg and Eminem, hit fourteen point three.",
+    "Still a million short."
+   ],
+   "source": "Fortnite on X • MBW • GamesRadar"
+  },
+  {
+   "scene": "e1",
+   "big": "GET IN EARLY",
+   "sub": "Big Bang 2023: hour-long queues",
+   "media": {
+    "src": "/home/claude/media/rift.jpg",
+    "type": "image",
+    "credit": "Epic Games"
+   },
+   "lines": [
+    "Going? Log in early.",
+    "At the Big Bang event, players reported queues of over an hour."
+   ],
+   "source": "Sportskeeda • Dexerto"
+  },
+  {
+   "scene": "payoff",
+   "big": "THE TOP 2",
+   "sub": "both came to watch a season end",
+   "media": {
+    "src": "/home/claude/media/remix.jpg",
+    "type": "image",
+    "credit": "Epic Games"
+   },
+   "lines": [
+    "Here's the thing.",
+    "Fortnite's two biggest crowds ever didn't show up for a launch.",
+    "They showed up for an ending.",
+    "And tomorrow's event is called Out of Time."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Counts are Epic's own. Does tomorrow beat fifteen point three million?",
+    "Follow for the numbers."
+   ]
+  }
+ ]
+}
