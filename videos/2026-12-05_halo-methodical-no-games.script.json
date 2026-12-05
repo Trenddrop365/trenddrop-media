@@ -1,0 +1,92 @@
+{
+ "topic_label": "HALO \u2022 NEW STUDIO",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "tts_replace": {
+  "Gigliotti": "Jilly-otti"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "0 GAMES RELEASED",
+   "sub": "the studio making the next Halo",
+   "media": {
+    "src": "/home/claude/media/halo/chief.jpg",
+    "type": "image",
+    "credit": "Xbox / Halo Studios"
+   },
+   "lines": [
+    "The next Halo is being made by a studio that's never released a game. Why?"
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "DEC 3",
+   "sub": "Activision buys Methodical Games",
+   "media": {
+    "src": "/home/claude/media/halo/methodical.jpg",
+    "type": "image",
+    "credit": "Methodical Games"
+   },
+   "lines": [
+    "On Thursday, Activision bought Methodical Games, and gave it the next Halo.",
+    "The first one made outside Halo's own studio since two thousand seven."
+   ],
+   "source": "Activision \u2022 Gematsu \u2022 Aftermath"
+  },
+  {
+   "scene": "m1",
+   "kind": "half",
+   "big": "COD'S TEAM IS MAKING HALO",
+   "sub": "A new team, separate from Call of Duty",
+   "lines": [
+    "Claim one. Call of Duty's team is making Halo.",
+    "Half true. Xbox says it's a new team. But its boss, Frank Gigliotti, worked on early Call of Duty at Infinity Ward."
+   ],
+   "source": "Xbox \u2022 Wccftech"
+  },
+  {
+   "scene": "m2",
+   "kind": "myth",
+   "big": "HALO STUDIOS SHUT DOWN",
+   "sub": "It's now a support team",
+   "lines": [
+    "Claim two. Halo Studios got shut down.",
+    "Myth. It lost the next game, but stays on as a support team."
+   ],
+   "source": "GamesRadar \u2022 GosuGamers"
+  },
+  {
+   "scene": "m3",
+   "kind": "myth",
+   "big": "MICROSOFT STOPPED BUYING",
+   "sub": "3,200 job cuts, then a new studio",
+   "lines": [
+    "Claim three. Microsoft's done buying studios.",
+    "Myth. After thirty-two hundred job cuts this year, it just bought one. To make Halo."
+   ],
+   "source": "Aftermath \u2022 GosuGamers"
+  },
+  {
+   "scene": "payoff",
+   "big": "BUILT ITS RIVALS",
+   "sub": "Call of Duty \u2022 Titanfall \u2022 Fortnite",
+   "media": {
+    "src": "/home/claude/media/halo/helmet.jpg",
+    "type": "image",
+    "credit": "Xbox / Halo Studios"
+   },
+   "lines": [
+    "Gigliotti also helped start Respawn, the Titanfall studio, then worked on Fortnite.",
+    "His studio's first game was never even announced.",
+    "So Halo now belongs to the people who built its biggest rivals."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Rescue, or gamble? The full week's in Trend Drop Weekly."
+   ]
+  }
+ ]
+}

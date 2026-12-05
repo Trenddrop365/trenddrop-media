@@ -1,0 +1,98 @@
+{
+ "topic_label": "GAME AWARDS \u2022 THU DEC 10",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "tts_replace": {
+  "GTA 6": "GTA six",
+  "RDR2": "Red Dead two",
+  "007": "double-oh-seven"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "8 NOMINATIONS",
+   "sub": "GTA 6 \u2022 and Rockstar's last game",
+   "media": {
+    "src": "/home/claude/media/tga/gta6_crop.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "GTA 6 has eight Game Awards nominations. So did Rockstar's last game. Guess how that went."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "2018: 8 NOMS",
+   "sub": "Red Dead Redemption 2: 4 wins, no GOTY",
+   "media": {
+    "src": "/home/claude/media/tga/rdr2_crop.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "In twenty eighteen, Red Dead Redemption 2 also had eight, and won four.",
+    "But Game of the Year went to God of War. Which also had eight."
+   ],
+   "source": "GameSpot \u2022 Notebookcheck"
+  },
+  {
+   "scene": "n2",
+   "big": "NOT A RECORD",
+   "sub": "Most ever: 12, Clair Obscur (2025)",
+   "bars": [
+    {
+     "label": "GTA 6 (2026)",
+     "value": 8,
+     "text": "8"
+    },
+    {
+     "label": "Clair Obscur: Expedition 33 (2025)",
+     "value": 12,
+     "text": "12"
+    }
+   ],
+   "lines": [
+    "This Thursday, GTA 6 leads the field.",
+    "But eight isn't a record. Last year, Clair Obscur: Expedition 33 got twelve."
+   ],
+   "source": "Gematsu \u2022 Dexerto \u2022 GamesRadar"
+  },
+  {
+   "scene": "n3",
+   "big": "6 IN THE RACE",
+   "sub": "Game of the Year nominees, 2026",
+   "media": {
+    "src": "/home/claude/media/tga/oot_slide03.jpg",
+    "type": "image",
+    "credit": "Nintendo"
+   },
+   "lines": [
+    "Six games are up for Game of the Year, and one first came out in nineteen ninety-eight."
+   ],
+   "source": "Gematsu \u2022 Dexerto"
+  },
+  {
+   "scene": "payoff",
+   "big": "THE REMATCH",
+   "sub": "Ocarina of Time is up for GOTY too",
+   "media": {
+    "src": "/home/claude/media/tga/oot_slide01.jpg",
+    "type": "image",
+    "credit": "Nintendo"
+   },
+   "lines": [
+    "Here's the twist.",
+    "It's Nintendo's remake of Ocarina of Time. It scored ninety-six.",
+    "But the original was the only ninety-nine on Metacritic, until GTA 6 tied it last month.",
+    "So GTA 6's big night could be a rematch with nineteen ninety-eight."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Does GTA 6 win it? The full week is in Trend Drop Weekly."
+   ]
+  }
+ ]
+}
