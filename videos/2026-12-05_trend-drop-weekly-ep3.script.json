@@ -1,0 +1,429 @@
+{
+ "topic_label": "TREND DROP WEEKLY \u2022 EP. 3",
+ "lens": "culture",
+ "voice": "af_heart",
+ "tts_replace": {
+  "GTA 6": "GTA six",
+  "GTA V": "GTA five",
+  "GTA 5": "GTA five",
+  "PS5": "PS five",
+  "Moana 2": "Moana two",
+  "Zootopia 2": "Zootopia two",
+  "NRG": "N R G",
+  "IMAX": "eye-max",
+  "Xbox 360": "Xbox three sixty",
+  "Halo Infinite": "Halo Infinite",
+  "007": "double-oh-seven"
+ },
+ "scenes": [
+  {
+   "scene": "cold",
+   "big": "THE NEXT HALO",
+   "sub": "...from a studio with no released game",
+   "lines": [
+    "The next Halo game, one of the biggest names in gaming, is being made by a studio that has never released a game of its own.",
+    "That's the kind of week it was. Records that might be too small, hits that are decades old, and a holiday that made half of what it used to.",
+    "This is Trend Drop Weekly, episode three. Six stories, and the numbers behind them."
+   ]
+  },
+  {
+   "scene": "ch1",
+   "chapter": "1",
+   "lens": "gaming",
+   "big": "HALO'S NEW HOME",
+   "sub": "Activision picks Methodical Games",
+   "lines": [
+    "Story one. Who gets to make Halo now."
+   ]
+  },
+  {
+   "scene": "h1",
+   "lens": "gaming",
+   "big": "DEC 3",
+   "sub": "Activision buys Methodical Games (Raleigh, NC)",
+   "lines": [
+    "On Thursday, Activision announced it had bought a studio called Methodical Games, based in Raleigh, North Carolina.",
+    "Its job? The next mainline Halo.",
+    "Activision's president says the goal is, quote, the best Halo game in history."
+   ]
+  },
+  {
+   "scene": "h2",
+   "lens": "gaming",
+   "big": "STUDIO NO. 3",
+   "sub": "Bungie \u2192 343 / Halo Studios \u2192 Activision",
+   "lines": [
+    "Halo turned twenty-five last month. The first game came out in November two thousand one.",
+    "To see why that's strange, look at who's held the keys.",
+    "Bungie made Halo until it left Microsoft in two thousand seven.",
+    "Then three four three Industries took over, shipping Halo four, Halo five and Halo Infinite, and renaming itself Halo Studios in twenty twenty-four.",
+    "This is the first mainline Halo built outside that studio since Bungie walked out."
+   ]
+  },
+  {
+   "scene": "h3",
+   "lens": "gaming",
+   "big": "268 + 3,200",
+   "sub": "Xbox job cuts: Sept + July",
+   "bars": [
+    {
+     "label": "Cuts in September (incl. Halo Studios)",
+     "value": 268,
+     "text": "268"
+    },
+    {
+     "label": "Cuts announced in July",
+     "value": 3200,
+     "text": "3,200"
+    }
+   ],
+   "lines": [
+    "And it comes after a brutal year.",
+    "In September, Xbox handed Halo to Activision and cut two hundred sixty-eight more jobs, including at Halo Studios, which is now a support team.",
+    "Halo Studios' last new release was this year's remake of the very first game, Campaign Evolved.",
+    "That followed thirty-two hundred cuts announced in July, plus studios sold off.",
+    "So Microsoft shrank its own Halo team, then bought a new one."
+   ]
+  },
+  {
+   "scene": "h4",
+   "lens": "gaming",
+   "big": "BUILT ITS RIVALS",
+   "sub": "Call of Duty \u2022 Titanfall \u2022 Fortnite",
+   "lines": [
+    "Here's the part that makes it interesting.",
+    "Methodical's studio head, Frank Gigliotti, worked on the early Call of Duty games at Infinity Ward, helped found Respawn, the Titanfall studio, then worked on Fortnite at Epic.",
+    "The studio raised its first money in twenty twenty-two for a game it never even announced.",
+    "So the people who built Halo's biggest rivals now get to build Halo. No date, no title yet.",
+    "Is that a rescue, or a gamble? Hold that thought, because the biggest game of the year had a week of its own."
+   ]
+  },
+  {
+   "scene": "ch2",
+   "chapter": "2",
+   "lens": "gaming",
+   "big": "GTA 6 BY THE HOURS",
+   "sub": "and what it costs to play",
+   "lines": [
+    "Story two. GTA 6, in hours and in dollars."
+   ]
+  },
+  {
+   "scene": "g1",
+   "lens": "gaming",
+   "big": "683M HOURS",
+   "sub": "PS5, first 4 days (Sony)",
+   "lines": [
+    "Sony says PlayStation players spent six hundred eighty-three million hours in GTA 6 in its first four days.",
+    "That's about seventy-eight thousand years of play, squeezed into one long weekend.",
+    "Thirty-nine million different players. Each one averaged about seventeen hours. That's more than four hours a day.",
+    "Sony also says GTA 6 was the first game played on about seven in ten new PS5s that week."
+   ]
+  },
+  {
+   "scene": "g2",
+   "lens": "gaming",
+   "big": "~7X WIKIPEDIA",
+   "sub": "Clay Shirky's 2008 estimate: ~100M hours",
+   "bars": [
+    {
+     "label": "All of Wikipedia (2008 estimate)",
+     "value": 100,
+     "text": "~100M"
+    },
+    {
+     "label": "GTA 6 on PS5, 4 days",
+     "value": 683,
+     "text": "683M"
+    }
+   ],
+   "lines": [
+    "For scale: back in two thousand eight, the writer Clay Shirky estimated that all of Wikipedia had taken about a hundred million hours of human effort to build.",
+    "GTA 6 players on one console beat that nearly seven times over, in four days.",
+    "One caveat. Those are Sony's own numbers, and Sony sells the console."
+   ]
+  },
+  {
+   "scene": "g3",
+   "lens": "tech",
+   "big": "$580",
+   "sub": "Cheapest new way to play (list price)",
+   "lines": [
+    "Which raises the other number. What does it cost to join them?",
+    "The cheapest new setup is an Xbox Series S at four ninety-nine ninety-nine, plus the game at seventy-nine ninety-nine. About five hundred eighty dollars.",
+    "A PS5 Digital plus the game is about six eighty. A PS5 Pro, about nine eighty."
+   ]
+  },
+  {
+   "scene": "g4",
+   "lens": "tech",
+   "big": "2013: $260",
+   "sub": "Xbox 360 + GTA V",
+   "bars": [
+    {
+     "label": "2013: Xbox 360 + GTA V",
+     "value": 260,
+     "text": "$260"
+    },
+    {
+     "label": "2026: Series S + GTA 6",
+     "value": 580,
+     "text": "$580"
+    }
+   ],
+   "lines": [
+    "In two thousand thirteen, an Xbox three sixty and GTA five came to about two hundred sixty.",
+    "And the Series S, sold as the budget console, launched at two ninety-nine. Now it costs more than a PS5 Digital did at launch.",
+    "So the cheapest way into GTA 6 costs more than two whole GTA five setups did.",
+    "Millions are paying it anyway. And over at the movies, the money went the other way."
+   ]
+  },
+  {
+   "scene": "ch3",
+   "chapter": "3",
+   "lens": "movies",
+   "big": "THE BOX OFFICE SWING",
+   "sub": "A halved holiday, a record forecast",
+   "lines": [
+    "Story three. A holiday that shrank, and a forecast that might be too small."
+   ]
+  },
+  {
+   "scene": "m1",
+   "lens": "movies",
+   "big": "HALF IN 2 YEARS",
+   "sub": "Thanksgiving 5-day, all films",
+   "bars": [
+    {
+     "label": "2024",
+     "value": 425,
+     "text": "$425M"
+    },
+    {
+     "label": "2025",
+     "value": 290,
+     "text": "$290M"
+    },
+    {
+     "label": "2026 (est.)",
+     "value": 224,
+     "text": "~$224M"
+    }
+   ],
+   "lines": [
+    "Thanksgiving weekend at the movies made about two hundred twenty-four million dollars this year, across every film, based on studio estimates.",
+    "Last year, two hundred ninety million. The year before, a record four hundred twenty-five.",
+    "That's roughly half, in two years."
+   ]
+  },
+  {
+   "scene": "m2",
+   "lens": "movies",
+   "big": "MOANA 2 > ALL OF 2026",
+   "sub": "$225.4M alone, Thanksgiving 2024",
+   "lines": [
+    "The Hunger Games wasn't the problem. Sunrise on the Reaping passed two hundred million dollars in its second weekend.",
+    "What was missing was a giant family sequel. In twenty twenty-four, Moana two alone made two hundred twenty-five point four million.",
+    "Last year it was Zootopia two, with about a hundred fifty-six million over the five days.",
+    "That's a bit more than every movie in theaters made this Thanksgiving, combined.",
+    "Disney's original this year, Hexed, made about thirty-four million on a reported budget of over two hundred million."
+   ]
+  },
+  {
+   "scene": "m3",
+   "lens": "movies",
+   "big": "$270M+",
+   "sub": "Avengers: Doomsday tracking (NRG)",
+   "lines": [
+    "Now, the other direction. Avengers: Doomsday opens December eighteenth.",
+    "The tracking firm N R G has it at at least two hundred seventy million dollars for opening weekend. That's its highest forecast ever, and above the December record held by Spider-Man: No Way Home.",
+    "But it would still only rank third all-time, behind Spider-Man: Brand New Day and Endgame."
+   ]
+  },
+  {
+   "scene": "m4",
+   "lens": "movies",
+   "big": "$180M \u2192 $360M",
+   "sub": "NRG on Brand New Day, 3 weeks out",
+   "bars": [
+    {
+     "label": "NRG forecast, 3 weeks out",
+     "value": 180,
+     "text": "$180M"
+    },
+    {
+     "label": "Actual opening",
+     "value": 360.1,
+     "text": "$360.1M"
+    }
+   ],
+   "lines": [
+    "And here's why some box office watchers think that's low.",
+    "Three weeks before Brand New Day opened this summer, the same tracker had it at about a hundred eighty million.",
+    "It opened to three hundred sixty point one. Exactly double.",
+    "Forecasts aren't results, and Dune: Part Three opens the same night with the IMAX screens. But if the pattern holds, December could fix what Thanksgiving lost.",
+    "Of course, not everything this week was about what's new. Some of the biggest hits are old."
+   ]
+  },
+  {
+   "scene": "ch4",
+   "chapter": "4",
+   "lens": "music",
+   "big": "WRAPPED IN THE PAST",
+   "sub": "Spotify's top songs of 2026",
+   "lines": [
+    "Story four. The sound of twenty twenty-six is mostly older than that."
+   ]
+  },
+  {
+   "scene": "s1",
+   "lens": "music",
+   "big": "1 OF 10",
+   "sub": "Top 10 songs worldwide released in 2026",
+   "lines": [
+    "Spotify Wrapped dropped on Wednesday. Of its ten most-streamed songs worldwide this year, only one actually came out in twenty twenty-six. That's BTS, with Swim.",
+    "Number one, End of Beginning by Djo, is from twenty twenty-two.",
+    "Number two, Babydoll, is eight years old. And number nine is Billie Jean. From nineteen eighty-three.",
+    "The artists are newer, at least. Spotify says Bad Bunny was its top artist worldwide for a record fifth time, with about nineteen and a half billion streams."
+   ]
+  },
+  {
+   "scene": "s2",
+   "lens": "music",
+   "big": "WHY NOW?",
+   "sub": "TV finales + festival sets",
+   "lines": [
+    "So why are old songs winning?",
+    "End of Beginning took off after the Stranger Things finale. Djo is the stage name of Joe Keery, who's in the show.",
+    "Justin Bieber's Beauty And A Beat, from twenty twelve, came back after his Coachella set, and landed at number four.",
+    "And there's a twist. Bieber sold his stake in his older songs in twenty twenty-three, a deal reported at around two hundred million dollars. So the buyer shares in that comeback.",
+    "No audio or lyrics here, for copyright reasons. And speaking of comebacks, one game is betting its biggest night on an ending."
+   ]
+  },
+  {
+   "scene": "ch5",
+   "chapter": "5",
+   "lens": "gaming",
+   "big": "OUT OF TIME",
+   "sub": "Fortnite's finale, today 2PM ET",
+   "lines": [
+    "Story five. Fortnite's record, on the line today."
+   ]
+  },
+  {
+   "scene": "f1",
+   "lens": "gaming",
+   "big": "15.3M AT ONCE",
+   "sub": "Galactus event, Dec 1, 2020",
+   "bars": [
+    {
+     "label": "Biggest concert ever (Rio, 1994)",
+     "value": 3.5,
+     "text": "~3.5M"
+    },
+    {
+     "label": "Fortnite Galactus (2020)",
+     "value": 15.3,
+     "text": "15.3M"
+    }
+   ],
+   "lines": [
+    "Fortnite's Chapter Seven finale, Out of Time, starts today at two PM Eastern.",
+    "The record it's chasing: fifteen point three million players at once, for the Galactus event in twenty twenty, by Fortnite's own count.",
+    "The biggest concert ever, Rod Stewart on a beach in Rio, drew about three and a half million. So, over four times that."
+   ]
+  },
+  {
+   "scene": "f2",
+   "lens": "gaming",
+   "big": "6 YEARS",
+   "sub": "and the record still stands",
+   "lines": [
+    "Travis Scott's concert peaked at twelve point three million. The Remix finale in twenty twenty-four, fourteen point three. Still a million short.",
+    "And notice which events hold the top two. Not launches. Endings.",
+    "Going? Log in early. At past big events, players reported queues of over an hour.",
+    "We'll have the number if Epic posts one."
+   ]
+  },
+  {
+   "scene": "ch6",
+   "chapter": "6",
+   "lens": "gaming",
+   "big": "THE REMATCH",
+   "sub": "The Game Awards \u2022 Thu Dec 10",
+   "lines": [
+    "Story six, and it's next week."
+   ]
+  },
+  {
+   "scene": "t1",
+   "lens": "gaming",
+   "big": "8 NOMINATIONS",
+   "sub": "GTA 6 leads The Game Awards 2026",
+   "lines": [
+    "The Game Awards are on Thursday, December tenth, in Los Angeles.",
+    "GTA 6 leads with eight nominations, including Game of the Year. Control Resonant and Resident Evil Requiem have six each.",
+    "And look who else is up for Game of the Year. The Legend of Zelda: Ocarina of Time. Nintendo's remake, released last month."
+   ]
+  },
+  {
+   "scene": "t2",
+   "lens": "gaming",
+   "big": "99 VS 96",
+   "sub": "Ocarina 1998: 99 \u2022 GTA 6: 99 \u2022 the remake: 96",
+   "bars": [
+    {
+     "label": "Ocarina remake (2026)",
+     "value": 96,
+     "text": "96"
+    },
+    {
+     "label": "Ocarina original (1998)",
+     "value": 99,
+     "text": "99"
+    },
+    {
+     "label": "GTA 6 (2026)",
+     "value": 99,
+     "text": "99"
+    }
+   ],
+   "lines": [
+    "Here's why that's a rematch.",
+    "GTA 6 launched with a ninety-nine on Metacritic. Only one game had ever scored that before. The original Ocarina of Time, from nineteen ninety-eight.",
+    "Nintendo's remake scored ninety-six.",
+    "So the year's biggest award could come down to the new record holder, against a remake of the old one.",
+    "The rest of the field: Phantom Blade Zero and 007 First Light. We'll have the results."
+   ]
+  },
+  {
+   "scene": "quick",
+   "big": "QUICK HITS",
+   "sub": "Also this week",
+   "lines": [
+    "Quick hits.",
+    "Avengers: Doomsday and Dune: Part Three both open December eighteenth, and Dune holds the US IMAX screens for three weeks.",
+    "Spotify says Wrapped reached seven hundred eighty-eight million listeners this year.",
+    "Artificial, the movie about the OpenAI boardroom crisis, opens in select theaters on Christmas Day.",
+    "And Halo's last mainline game, Infinite, came out in twenty twenty-one. Nobody has given a date for the next one."
+   ]
+  },
+  {
+   "scene": "verdict",
+   "big": "THE VERDICT",
+   "sub": "Endings, old hits and new hands",
+   "lines": [
+    "So, the week's verdict.",
+    "The biggest numbers this week weren't about new things. Fortnite's records came from endings. Spotify's top songs came from the past. Even next week's top award is a rematch with nineteen ninety-eight. And Halo's future is in the hands of the people who built its rivals.",
+    "Next week, we'll have The Game Awards results, and the final countdown to Doomsday.",
+    "Here's our question for you. Rescue or gamble: should Halo be made by the Call of Duty and Fortnite veterans? Tell us in the comments."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "That's the week. Follow Trend Drop for the next drop."
+   ]
+  }
+ ]
+}
