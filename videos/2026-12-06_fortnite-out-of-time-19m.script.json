@@ -1,0 +1,108 @@
+{
+ "topic_label": "FORTNITE \u2022 OUT OF TIME",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "list_total": 4,
+ "countdown": true,
+ "tts_replace": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "19M+ PLAYERS",
+   "sub": "to watch Fortnite end something",
+   "media": {
+    "src": "/home/claude/media/fn/drake_d.jpg",
+    "type": "image",
+    "credit": "Epic Games"
+   },
+   "lines": [
+    "Fortnite's biggest crowd ever just showed up to watch it end something. Why?"
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "+4 MILLION",
+   "sub": "over a record that stood 6 years",
+   "media": {
+    "src": "/home/claude/media/fn/drake_red_d.jpg",
+    "type": "image",
+    "credit": "Epic Games"
+   },
+   "lines": [
+    "Saturday's Out of Time beat a six-year-old record by about four million players."
+   ],
+   "source": "Epic Games on X \u2022 OutputLag",
+   "note": "No game audio, for copyright"
+  },
+  {
+   "scene": "4",
+   "big": "12.3M",
+   "sub": "Travis Scott concert \u2022 2020",
+   "lines": [
+    "Number four. Travis Scott's concert, twenty twenty. Twelve point three million. Just a show."
+   ],
+   "source": "Epic \u2022 Music Business Worldwide"
+  },
+  {
+   "scene": "3",
+   "big": "14.3M",
+   "sub": "Remix: The Finale \u2022 2024",
+   "lines": [
+    "Number three. Remix, The Finale, twenty twenty-four. Fourteen point three million. It ended a chapter."
+   ],
+   "source": "Epic \u2022 Music Business Worldwide"
+  },
+  {
+   "scene": "2",
+   "big": "15.3M",
+   "sub": "Galactus \u2022 2020",
+   "lines": [
+    "Number two. Galactus, twenty twenty. Fifteen point three million. It ended a season."
+   ],
+   "source": "Epic \u2022 GamesRadar \u2022 PC Gamer"
+  },
+  {
+   "scene": "1",
+   "big": "19M+",
+   "sub": "Out of Time \u2022 Dec 5, 2026",
+   "bars": [
+    {
+     "label": "Finale 2025",
+     "value": 10.5,
+     "text": "10.5M"
+    },
+    {
+     "label": "Finale 2026",
+     "value": 19.0,
+     "text": "19M+"
+    }
+   ],
+   "lines": [
+    "Number one. Out of Time. Over nineteen million, Epic says. The masked villain? Drake.",
+    "A year ago, the last finale drew ten and a half million. This one nearly doubled it."
+   ],
+   "source": "Epic \u2022 PC Gamer \u2022 Push Square"
+  },
+  {
+   "scene": "payoff",
+   "big": "NO CHAPTER 8",
+   "sub": "It's Fortnite Infinite now",
+   "media": {
+    "src": "/home/claude/media/fn/infinite_d.jpg",
+    "type": "image",
+    "credit": "Epic Games"
+   },
+   "lines": [
+    "So three of the four biggest crowds came for an ending.",
+    "And this one ended all of them. There's no Chapter eight. It's Fortnite Infinite now."
+   ],
+   "source": "Epic \u2022 IBTimes \u2022 GosuGamers"
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Those counts are Epic's own, and showing up earned a free outfit. Biggest moment ever, or biggest giveaway?"
+   ]
+  }
+ ]
+}
