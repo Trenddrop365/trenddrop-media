@@ -1,0 +1,110 @@
+{
+ "topic_label": "EPIC \u2022 ALL IN ON AI",
+ "lens": "tech",
+ "voice": "af_heart",
+ "tts_replace": {
+  "AI-first": "AI first"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "ALL IN ON AI",
+   "sub": "So were the new skins AI?",
+   "media": {
+    "src": "media/img2.jpg",
+    "type": "image",
+    "credit": "EPIC GAMES (VIA KOTAKU)"
+   },
+   "lines": [
+    "Epic's boss says it's all in on AI. So were Fortnite's new skins made with it?"
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "8 NEW SKINS",
+   "sub": "Epic: \"our most detailed ever\"",
+   "media": {
+    "src": "media/img1.jpg",
+    "type": "image",
+    "credit": "EPIC GAMES"
+   },
+   "lines": [
+    "Eight new Battle Pass outfits. Epic calls them its most detailed ever.",
+    "Lots of players looked and said: that's AI."
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "myth",
+   "stamp": "UNCONFIRMED",
+   "big": "IT'S AI",
+   "sub": "Claim: Epic admitted it",
+   "source": "Inven Global \u2022 VICE, Dec 7",
+   "media": {
+    "src": "media/img3.jpg",
+    "type": "image",
+    "credit": "EPIC GAMES"
+   },
+   "lines": [
+    "Claim one. Epic admitted the skins are AI.",
+    "Not confirmed. Epic hasn't said either way."
+   ]
+  },
+  {
+   "scene": "m2",
+   "kind": "myth",
+   "big": "BACKING OFF",
+   "sub": "Claim: Epic will rethink AI",
+   "source": "Sweeney on X, via Kotaku \u2022 Inven",
+   "media": {
+    "src": "media/img4.jpg",
+    "type": "image",
+    "credit": "EPIC GAMES"
+   },
+   "lines": [
+    "Claim two. The backlash made Epic rethink AI.",
+    "His reply? No we're not. Anything we can make better and faster with AI, we'll do it."
+   ]
+  },
+  {
+   "scene": "m3",
+   "kind": "half",
+   "stamp": "NOT YET",
+   "big": "AI = FASTER",
+   "sub": "Its Disney game: no date",
+   "source": "Bloomberg, via Dexerto \u2022 GamingBolt",
+   "media": {
+    "src": "media/img5.jpg",
+    "type": "image",
+    "credit": "DISNEY / EPIC GAMES"
+   },
+   "lines": [
+    "Claim three. AI makes Epic faster.",
+    "Its Marvel and Star Wars shooter was due in March. It's reportedly delayed, no new date, and the team was told to go AI first."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "\"SCARLET LETTER\"",
+   "sub": "Sweeney on Steam's AI labels",
+   "source": "VGC \u2022 Windows Central \u2022 GamesRadar",
+   "media": {
+    "src": "media/img6.jpg",
+    "type": "image",
+    "credit": "EPIC GAMES / VALVE (VIA VGC)"
+   },
+   "lines": [
+    "And here's the part that matters to you.",
+    "In June, Sweeney called Steam's AI disclosure label a Scarlet Letter.",
+    "So the boss who's all in on AI is against the kind of label that would answer your question."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Should games have to tell you when they use AI?",
+    "Follow for more."
+   ]
+  }
+ ]
+}
