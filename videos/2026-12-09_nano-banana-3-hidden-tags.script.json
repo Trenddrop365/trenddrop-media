@@ -1,0 +1,109 @@
+{
+ "topic_label": "NANO BANANA 3 \u2022 GOOGLE AI",
+ "lens": "tech",
+ "voice": "af_heart",
+ "tts_replace": {
+  "SynthID": "Synth ID",
+  "8K": "eight K",
+  "Nano Banana 3": "Nano Banana three"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "WHAT'S BEHIND IT?",
+   "sub": "Google's Nano Banana 3",
+   "media": {
+    "src": "/home/claude/td/media/gdm.mp4",
+    "type": "video",
+    "start": 5.5,
+    "max": 3.5,
+    "credit": "Google DeepMind"
+   },
+   "lines": [
+    "Google's new AI can pull anything out of your photo. So what's behind it?"
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "LAYERS UP TO 8K",
+   "sub": "Every gap gets painted in",
+   "media": {
+    "src": "/home/claude/td/media/gdm.mp4",
+    "type": "video",
+    "start": 0.3,
+    "max": 4,
+    "credit": "Google DeepMind"
+   },
+   "note": "Demo clip kept short, no audio",
+   "lines": [
+    "Nano Banana 3 splits one flat photo into layers, up to 8K.",
+    "And every gap it opens, it paints in itself."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "218 / SECOND",
+   "sub": "Last version: 1 billion images in 53 days",
+   "media": {
+    "src": "/home/claude/td/media/vb_hero.jpg",
+    "type": "image",
+    "credit": "VentureBeat, made with Nano Banana 3"
+   },
+   "lines": [
+    "That matters, because the last version made a billion images in fifty-three days.",
+    "That's about two hundred eighteen, every second."
+   ]
+  },
+  {
+   "scene": "n3",
+   "big": "2 HIDDEN TAGS",
+   "sub": "SynthID + Content Credentials",
+   "media": {
+    "src": "/home/claude/td/media/gdm.mp4",
+    "type": "video",
+    "start": 27,
+    "max": 4,
+    "credit": "Google DeepMind"
+   },
+   "lines": [
+    "So Google marks every image it makes, or edits, with two hidden labels.",
+    "An invisible SynthID watermark, and Content Credentials."
+   ]
+  },
+  {
+   "scene": "n4",
+   "big": "EDITED = TAGGED",
+   "sub": "Google: identifies AI-generated or edited",
+   "media": {
+    "src": "/home/claude/td/media/gdm.mp4",
+    "type": "video",
+    "start": 19,
+    "max": 4,
+    "credit": "Google DeepMind"
+   },
+   "lines": [
+    "Which means a real photo you only tidied up now carries an AI tag too."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "CAN BE SCRUBBED",
+   "sub": "WIRED: watermarks can be tampered with",
+   "media": {
+    "src": "/home/claude/td/media/vb_comic1.jpg",
+    "type": "image",
+    "credit": "VentureBeat, made with Nano Banana 3"
+   },
+   "lines": [
+    "But WIRED warns a determined faker can still tamper with those watermarks.",
+    "So the honest edit gets tagged, and the worst fakes might not."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Should a touched-up photo count as AI, or only a fake?"
+   ]
+  }
+ ]
+}
