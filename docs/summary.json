@@ -1,1 +1,34 @@
-{"updated": "waiting for the first data run", "subscribers": 3, "tier1": {"subs_need": 500, "projected": null, "pace": "first numbers arrive after the first data run", "bottleneck": "—"}, "views_per_day_14d": 0, "testing_now": {}, "best_recent": []}
+{
+ "updated": "2026-12-09",
+ "subscribers": 3.0,
+ "tier1": {
+  "subs_need": 500,
+  "projected": null,
+  "pace": "needs 144x today's pace to get there in 180 days",
+  "bottleneck": "Shorts views"
+ },
+ "views_per_day_14d": 231,
+ "testing_now": {
+  "length": "short_20_35",
+  "hook": "number_first_frame",
+  "close": "subscribe_reason",
+  "lens": "music",
+  "format": "five_things",
+  "first_frame": "question_text",
+  "title_style": "flat_claim"
+ },
+ "best_recent": [
+  {
+   "title": "Fortnite's Biggest Event Was 4x the Biggest Concert",
+   "views": 958.0
+  },
+  {
+   "title": "Fortnite's Biggest Crowd Ever Came to Watch It End",
+   "views": 374.0
+  },
+  {
+   "title": "Hunger Games Week 2 Made 2x Disney's $200M Movie",
+   "views": 528.0
+  }
+ ]
+}
