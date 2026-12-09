@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trend Drop · Progress</title>
+<style>
+  :root{--plum:#160A26;--raised:#2A1240;--orange:#FF6A2B;--magenta:#FF3D8B;--cream:#FFF1E6;--haze:#B9A7C9}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--plum);color:var(--cream);font:16px/1.5 Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  main{max-width:760px;margin:0 auto;padding:32px 20px 60px}
+  .brand{font-weight:900;letter-spacing:-.02em;font-size:28px}.brand span{color:var(--orange)}
+  .tag{color:var(--haze);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:24px 0}
+  .card{background:var(--raised);border-radius:12px;padding:16px}
+  .big{font-size:34px;font-weight:900;color:var(--orange);line-height:1.1}
+  .lbl{color:var(--haze);font-size:13px}
+  .bar{height:10px;background:#3b2056;border-radius:6px;overflow:hidden;margin-top:8px}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--magenta))}
+  h2{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--haze);margin:28px 0 8px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  td{padding:7px 4px;border-bottom:1px solid #3b2056}
+  td.n{text-align:right;color:var(--orange);font-weight:700}
+  .muted{color:var(--haze);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">TREND <span>DROP</span></div>
+  <div class="tag">Road to monetization · updated daily</div>
+  <div class="grid">
+    <div class="card"><div class="lbl">Subscribers (tier 1 needs 500)</div><div class="big" id="subs">–</div><div class="bar"><i id="subsbar" style="width:0"></i></div></div>
+    <div class="card"><div class="lbl">Views per day (last 14 days)</div><div class="big" id="vpd">–</div></div>
+    <div class="card"><div class="lbl">Biggest blocker</div><div class="big" style="font-size:22px" id="bott">–</div><div class="muted" id="pace"></div></div>
+  </div>
+  <h2>What the engine is testing now</h2>
+  <table id="testing"></table>
+  <h2>Best recent Shorts</h2>
+  <table id="best"></table>
+  <p class="muted" id="upd"></p>
+</main>
+<script>
+const nice = s => String(s).replace(/_/g, " ");
+fetch("summary.json", {cache: "no-store"}).then(r => r.json()).then(d => {
+  const subs = d.subscribers || 0, need = d.tier1.subs_need || 500;
+  document.getElementById("subs").textContent = subs;
+  document.getElementById("subsbar").style.width = Math.min(100, subs / need * 100) + "%";
+  document.getElementById("vpd").textContent = (d.views_per_day_14d || 0).toLocaleString();
+  document.getElementById("bott").textContent = d.tier1.bottleneck;
+  document.getElementById("pace").textContent = d.tier1.projected ? "Projected: " + d.tier1.projected : (d.tier1.pace || "");
+  document.getElementById("testing").innerHTML = Object.entries(d.testing_now || {})
+    .map(([k, v]) => `<tr><td>${nice(k)}</td><td class="n">${nice(v)}</td></tr>`).join("");
+  document.getElementById("best").innerHTML = (d.best_recent || [])
+    .map(v => `<tr><td>${v.title}</td><td class="n">${Math.round(v.views).toLocaleString()} views</td></tr>`).join("");
+  document.getElementById("upd").textContent = "Updated " + d.updated + ". Numbers from YouTube Analytics, about 2 days behind.";
+}).catch(() => { document.getElementById("upd").textContent = "No data yet."; });
+</script>
+</body>
+</html>
