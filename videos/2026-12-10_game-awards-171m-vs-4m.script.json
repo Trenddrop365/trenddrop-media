@@ -1,0 +1,14 @@
+{
+ "topic_label": "WORTH THE HYPE? • THE GAME AWARDS",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "tts_replace": {"GTA 6": "GTA six", "StreamCharts": "Stream Charts"},
+ "scenes": [
+  {"scene": "hook", "big": "171M? OR 4.4M?", "sub": "Same report", "lines": ["A hundred seventy-one million for The Game Awards. Or four point four?"]},
+  {"scene": "s2", "big": "BOTH FROM THE SHOW", "sub": "The Game Awards' own Dec 2025 report", "media": {"src": "media/eng.jpg", "type": "image", "credit": "The Game Awards"}, "lines": ["Both numbers come from the show's own report."]},
+  {"scene": "m1", "kind": "myth", "stamp": "HALF TRUE", "big": "171M VIEWERS", "sub": "171M livestreams, not people", "source": "The Game Awards, Dec 18 2025", "media": {"src": "media/ps.jpg", "type": "image", "credit": "The Game Awards"}, "lines": ["A hundred seventy-one million counts livestreams, across dozens of sites. Not people."]},
+  {"scene": "n1", "big": "4.4M AT ONCE", "sub": "Peak: YouTube, Twitch + West", "bars": [{"label": "Livestreams counted", "value": 171, "text": "171M"}, {"label": "Watching at once", "value": 4.4, "text": "4.4M"}], "note": "Peak via StreamCharts; China not included", "lines": ["At the peak, about four point four million were watching at once, on YouTube, Twitch and other Western sites."]},
+  {"scene": "payoff", "big": "17 MINUTES", "sub": "of awards in a 3.5-hour show (one count)", "media": {"src": "media/tr.jpg", "type": "image", "credit": "The Game Awards"}, "lines": ["And one count of last year's show found just seventeen minutes of actual awards. Out of three and a half hours."]},
+  {"scene": "cta", "lines": ["Tonight, GTA 6 goes for eight.", "Subscribe for the numbers behind gaming and pop culture."]}
+ ]
+}
