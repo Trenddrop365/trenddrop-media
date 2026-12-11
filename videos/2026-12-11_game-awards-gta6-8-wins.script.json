@@ -1,0 +1,91 @@
+{
+ "topic_label": "BY THE NUMBERS \u2022 GAME AWARDS",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "tts_replace": {
+  "GTA 6": "GTA six"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "8 WINS",
+   "sub": "AND IT STILL LOST TWICE",
+   "media": {
+    "src": "/home/claude/td/dl/gta_goty_dk.jpg",
+    "type": "image",
+    "credit": "ROCKSTAR GAMES"
+   },
+   "lines": [
+    "GTA 6 just won eight Game Awards.",
+    "And it still lost twice."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "2X RED DEAD",
+   "sub": "Red Dead 2 won 4 in 2018",
+   "bars": [
+    {
+     "label": "RED DEAD 2 (2018)",
+     "value": 4,
+     "text": "4"
+    },
+    {
+     "label": "GTA 6 (2026)",
+     "value": 8,
+     "text": "8"
+    }
+   ],
+   "lines": [
+    "That's double Rockstar's last game.",
+    "Red Dead 2 went home with four."
+   ]
+  },
+  {
+   "scene": "m1",
+   "big": "LOSS #1: ART",
+   "sub": "to a remake of a 1998 game",
+   "media": {
+    "src": "/home/claude/td/dl/oot_006_dk.jpg",
+    "type": "image",
+    "credit": "NINTENDO"
+   },
+   "lines": [
+    "Loss one. Best Art Direction",
+    "went to Ocarina of Time,",
+    "a remake of a game from 1998."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "LOSS #2: RECORD",
+   "sub": "most wins in one night",
+   "bars": [
+    {
+     "label": "GTA 6 (2026)",
+     "value": 8,
+     "text": "8"
+    },
+    {
+     "label": "CLAIR OBSCUR (2025)",
+     "value": 9,
+     "text": "9"
+    }
+   ],
+   "lines": [
+    "Loss two. The record.",
+    "Last year, Clair Obscur won nine.",
+    "GTA 6 came up one short."
+   ]
+  },
+  {
+   "scene": "cta",
+   "big": "8 WINS",
+   "sub": "BY THE NUMBERS",
+   "lines": [
+    "By the numbers,",
+    "that's how you win eight Game Awards and still lose."
+   ]
+  }
+ ]
+}
