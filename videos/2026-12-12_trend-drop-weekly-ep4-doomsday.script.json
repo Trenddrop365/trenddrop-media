@@ -1,0 +1,444 @@
+{
+ "topic_label": "TREND DROP WEEKLY \u2022 EP. 4",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {
+  "PG-13": "PG thirteen",
+  "Mar 26": "March twenty-sixth"
+ },
+ "scenes": [
+  {
+   "scene": "cold",
+   "big": "NOT ENDGAME",
+   "sub": "the record Doomsday really has to beat",
+   "media": {
+    "src": "/home/claude/media/g_disneymovies_avengersdoomsday_dr_doom_6cc246af.jpeg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "Avengers: Doomsday opens Friday, and everyone's asking if it can beat Endgame.",
+    "Here's the thing. Endgame isn't the record anymore.",
+    "And the people forecasting this opening disagree by about a hundred million dollars.",
+    "So, spoiler-free, here's everything to know before you buy a ticket.",
+    "When it opens, who's in it, what to watch first, the fight over the best screens, and the number it actually has to beat."
+   ]
+  },
+  {
+   "scene": "ch1",
+   "chapter": "1",
+   "lens": "movies",
+   "big": "WHEN & HOW LONG",
+   "sub": "dates, rating, runtime",
+   "lines": [
+    "Chapter one. When it opens, and how long you'll be sitting there."
+   ]
+  },
+  {
+   "scene": "a1",
+   "big": "DEC 18",
+   "sub": "US release \u2022 UK and some markets Dec 16",
+   "media": {
+    "src": "/home/claude/media/p_disneymovies_avengers_doomsday_final_poster_6418ce17.jpeg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "Doomsday opens in US theaters on Friday, December eighteenth.",
+    "Some countries get it a couple of days earlier. Disney confirmed the UK date as the sixteenth.",
+    "It's rated PG thirteen, for action violence, bloody images and language. That's from Disney's own listing."
+   ]
+  },
+  {
+   "scene": "a2",
+   "big": "2H 45M",
+   "sub": "reported runtime (THR) \u2022 Endgame: 3H 1M",
+   "bars": [
+    {
+     "label": "Infinity War",
+     "value": 149,
+     "text": "2H 29M"
+    },
+    {
+     "label": "Doomsday (reported)",
+     "value": 165,
+     "text": "2H 45M"
+    },
+    {
+     "label": "Endgame",
+     "value": 181,
+     "text": "3H 1M"
+    }
+   ],
+   "lines": [
+    "The runtime is reportedly about two hours and forty-five minutes.",
+    "That number comes from a Hollywood Reporter story in July, and Disney hasn't put it on its own page yet.",
+    "If it holds, it's the second-longest Marvel movie ever, behind only Endgame at just over three hours.",
+    "So plan the drink size accordingly."
+   ]
+  },
+  {
+   "scene": "a3",
+   "big": "2,793 DAYS",
+   "sub": "since the last Avengers movie",
+   "bars": [
+    {
+     "label": "Infinity War to Endgame",
+     "value": 364,
+     "text": "364 DAYS"
+    },
+    {
+     "label": "Endgame to Doomsday",
+     "value": 2793,
+     "text": "2,793"
+    }
+   ],
+   "lines": [
+    "And here's how long the wait has been.",
+    "Endgame came out on April twenty-sixth, twenty nineteen.",
+    "By Friday, that's two thousand seven hundred ninety-three days.",
+    "The gap between Infinity War and Endgame? Three hundred sixty-four.",
+    "It was supposed to be shorter, too. Doomsday was first dated for May first of this year, then Marvel pushed both Avengers films back about seven months."
+   ]
+  },
+  {
+   "scene": "ch2",
+   "chapter": "2",
+   "lens": "movies",
+   "big": "WHO'S IN IT",
+   "sub": "a cast list read out with chairs",
+   "lines": [
+    "Chapter two. Who's in it."
+   ]
+  },
+  {
+   "scene": "b1",
+   "big": "5H 27M",
+   "sub": "the chair-by-chair cast reveal (Mar 26, 2025)",
+   "media": {
+    "src": "/home/claude/media/chairs.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "Marvel didn't announce this cast with a press release.",
+    "It livestreamed empty chairs, each with a name on the back, and revealed them one at a time.",
+    "The stream ran five hours and twenty-seven minutes.",
+    "Disney says it drew two hundred seventy-five million views, Marvel's biggest livestream ever."
+   ]
+  },
+  {
+   "scene": "b2",
+   "big": "DOCTOR DOOM",
+   "sub": "Robert Downey Jr.",
+   "media": {
+    "src": "/home/claude/media/g_movies_avengersdoomsday_drdoom_poster_2f49df7d.jpeg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "The biggest name on those chairs was a familiar one.",
+    "Robert Downey Junior, who played Tony Stark for eleven years, is back. As the villain. Doctor Doom.",
+    "Directing are Joe and Anthony Russo, the brothers behind Infinity War and Endgame, with Stephen McFeely writing.",
+    "They shot it in the UK at Pinewood Studios, and on location in Bahrain, wrapping in September twenty twenty-five.",
+    "That's more than a year of finishing work on a film this size, and with this many faces, it needs it."
+   ]
+  },
+  {
+   "scene": "b3",
+   "big": "27 \u2192 32",
+   "sub": "names on the chairs vs Disney's cast list now",
+   "bars": [
+    {
+     "label": "Names in the chair livestream",
+     "value": 27,
+     "text": "27"
+    },
+    {
+     "label": "Names on Disney's cast page",
+     "value": 32,
+     "text": "32"
+    }
+   ],
+   "lines": [
+    "That stream named twenty-seven actors.",
+    "Disney's own cast page now lists thirty-two.",
+    "Alongside the Avengers you'd expect, like Chris Hemsworth, Anthony Mackie and Paul Rudd, there are the new Fantastic Four, led by Pedro Pascal and Vanessa Kirby.",
+    "And then there's the twist nobody saw coming a few years ago: the old X-Men.",
+    "Patrick Stewart, Ian McKellen, James Marsden, Rebecca Romijn, Alan Cumming. Plus Channing Tatum as Gambit.",
+    "Chris Evans is on the list too, after showing up in one of the teasers."
+   ]
+  },
+  {
+   "scene": "ch3",
+   "chapter": "3",
+   "lens": "movies",
+   "big": "WATCH FIRST",
+   "sub": "Disney's homework list",
+   "lines": [
+    "Chapter three. What to watch before you go."
+   ]
+  },
+  {
+   "scene": "c1",
+   "big": "15 TITLES",
+   "sub": "Disney+ official Doomsday watchlist",
+   "lines": [
+    "Disney plus put out its own watchlist for Doomsday.",
+    "It's fifteen titles long. That includes the first two X-Men movies from two thousand and two thousand three, both seasons of Loki, and most of the big Avengers films.",
+    "That's a lot of homework for one Friday.",
+    "And honestly? Most people won't watch fifteen titles in six days.",
+    "Disney knows that too. A list that long mostly tells you one thing: how many stories this movie is trying to pull together."
+   ]
+  },
+  {
+   "scene": "c2",
+   "big": "IF YOU HAVE 3",
+   "sub": "the three newest titles on Disney's list",
+   "media": {
+    "src": "/home/claude/media/g_disneymovies_avengers_doomsday_1_9269927f.jpeg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "If you only have time for three, here's our pick, and it's simple.",
+    "Take the three newest ones on Disney's own list.",
+    "Deadpool and Wolverine, for how the old Fox heroes crossed over.",
+    "Thunderbolts star, for the newest team.",
+    "And Fantastic Four: First Steps, because its end-credits scene points straight at Doom.",
+    "Everything else, a recap video will cover. Those three set up the people on screen."
+   ]
+  },
+  {
+   "scene": "ch4",
+   "chapter": "4",
+   "lens": "movies",
+   "big": "THE SCREEN WAR",
+   "sub": "Doomsday vs Dune, same night",
+   "lines": [
+    "Chapter four. The fight over the best seat in the house."
+   ]
+  },
+  {
+   "scene": "d1",
+   "big": "NO US IMAX",
+   "sub": "Dune: Part Three opens the same day",
+   "bars": [
+    {
+     "label": "Dune: Part Three IMAX run",
+     "value": 21,
+     "text": "~3 WEEKS"
+    }
+   ],
+   "lines": [
+    "Here's something a lot of fans don't know until they try to book.",
+    "Dune: Part Three opens the very same day, and it holds America's IMAX screens for about three weeks.",
+    "So if you want the biggest Doomsday screen in the US this weekend, it isn't IMAX.",
+    "Dune's director, Denis Villeneuve, was reportedly disappointed about sharing the date."
+   ]
+  },
+  {
+   "scene": "d2",
+   "big": "INFINITY VISION",
+   "sub": "Disney's label for existing premium screens",
+   "lines": [
+    "Disney's answer is something called Infinity Vision.",
+    "It's not new technology. It's a certification Disney put on premium screens theaters already have, like Cinemark XD, Regal RX and AMC Prime.",
+    "That matters for you, because those are the screens selling out first."
+   ]
+  },
+  {
+   "scene": "d3",
+   "big": "$50M SOLD",
+   "sub": "100 days before release (Disney CFO)",
+   "bars": [
+    {
+     "label": "First 24 hours, premium screens",
+     "value": 16.5,
+     "text": "$16.5M"
+    },
+    {
+     "label": "Sold by 100 days out",
+     "value": 50,
+     "text": "$50M+"
+    }
+   ],
+   "lines": [
+    "And those tickets went early.",
+    "Presales opened back on July twentieth, only on those premium screens.",
+    "TheWrap reported sixteen and a half million dollars in the first twenty-four hours, from about a thousand screens.",
+    "By September, Disney's chief financial officer said it had sold over fifty million dollars of tickets, with a hundred days still to go.",
+    "Remember who's saying it: that's the company selling the movie. But it's a number its finance chief said out loud to investors."
+   ]
+  },
+  {
+   "scene": "ch5",
+   "chapter": "5",
+   "lens": "movies",
+   "big": "THE REAL RECORD",
+   "sub": "it isn't Endgame's anymore",
+   "lines": [
+    "Chapter five. The number it actually has to beat."
+   ]
+  },
+  {
+   "scene": "e1",
+   "big": "$360M",
+   "sub": "Spider-Man: Brand New Day, summer 2026",
+   "bars": [
+    {
+     "label": "Infinity War (2018)",
+     "value": 257.7,
+     "text": "$258M"
+    },
+    {
+     "label": "Endgame (2019)",
+     "value": 357.1,
+     "text": "$357M"
+    },
+    {
+     "label": "Brand New Day (2026)",
+     "value": 360,
+     "text": "$360M"
+    }
+   ],
+   "lines": [
+    "Most of the talk is about Endgame's opening weekend: three hundred fifty-seven million dollars in North America.",
+    "That record stood for seven years.",
+    "Then this summer, Spider-Man: Brand New Day opened to three hundred sixty million, and took it.",
+    "So Doomsday isn't chasing the last Avengers movie. It's chasing Spider-Man."
+   ]
+  },
+  {
+   "scene": "e2",
+   "big": "$100M APART",
+   "sub": "two forecasts, same movie, same week",
+   "bars": [
+    {
+     "label": "NRG survey (Dec 3)",
+     "value": 280,
+     "text": "$280M"
+    },
+    {
+     "label": "Record",
+     "value": 360,
+     "text": "$360M"
+    },
+    {
+     "label": "BoxOfficePro (top of range)",
+     "value": 400,
+     "text": "$400M"
+    }
+   ],
+   "lines": [
+    "And here's where it gets strange.",
+    "The tracking survey studios use, from a firm called NRG, had Doomsday around two hundred seventy million in late November, then two hundred eighty this month.",
+    "Deadline's sources say over three hundred.",
+    "But the trade forecaster BoxOfficePro has it at three hundred seventy to four hundred million.",
+    "Same movie, same week. One number misses the record by eighty million. The other beats it by forty.",
+    "Why so far apart? Surveys ask people if they plan to go. Presales count tickets already bought. And a lot of Doomsday's tickets were bought months ago.",
+    "Here's the other way to see it.",
+    "Marvel's last team movie, Fantastic Four: First Steps, opened to about a hundred eighteen million this summer.",
+    "Even the lowest Doomsday forecast is more than double that.",
+    "So nobody's asking whether it's a hit. The only question is which record it lands near."
+   ]
+  },
+  {
+   "scene": "e3",
+   "big": "563M VIEWS",
+   "sub": "final trailer, first 24 hours (Deadline)",
+   "media": {
+    "src": "/home/claude/media/pp_avengersdoomsday_marvel_banner_desktop_3c5198a2.jpeg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "There's one more clue.",
+    "Deadline reported the final trailer pulled five hundred sixty-three million views in its first day.",
+    "That's a Disney record. But it's not the all-time one.",
+    "That belongs to, you guessed it, Spider-Man: Brand New Day, at over seven hundred million.",
+    "For one year, Marvel's own biggest team-up keeps running into the same wall."
+   ]
+  },
+  {
+   "scene": "e4",
+   "big": "DUNE: $85-100M",
+   "sub": "BoxOfficePro forecast, same weekend",
+   "bars": [
+    {
+     "label": "Dune: Part Three (forecast)",
+     "value": 92,
+     "text": "$85-100M"
+    },
+    {
+     "label": "Doomsday (NRG)",
+     "value": 280,
+     "text": "$280M"
+    }
+   ],
+   "lines": [
+    "And remember Dune. It's forecast at eighty-five to a hundred million on the same weekend.",
+    "If both land anywhere near those numbers, it could be one of the biggest December weekends theaters have ever had."
+   ]
+  },
+  {
+   "scene": "ch6",
+   "chapter": "6",
+   "lens": "movies",
+   "big": "WHAT'S NEXT",
+   "sub": "this week, then Secret Wars",
+   "lines": [
+    "Chapter six. What happens next."
+   ]
+  },
+  {
+   "scene": "f1",
+   "big": "DEC 14 \u2022 DEC 15",
+   "sub": "premiere, then reviews (both reported)",
+   "lines": [
+    "The world premiere is reportedly Monday in Los Angeles.",
+    "Reviews are reportedly allowed out on Tuesday.",
+    "Neither date is from Marvel itself, so treat them as likely, not locked.",
+    "If you want to stay spoiler-free, Monday night is when to mute some words."
+   ]
+  },
+  {
+   "scene": "f2",
+   "big": "DEC 17, 2027",
+   "sub": "Avengers: Secret Wars",
+   "bars": [
+    {
+     "label": "Days from Doomsday to Secret Wars",
+     "value": 364,
+     "text": "364 DAYS"
+    }
+   ],
+   "lines": [
+    "And this is only part one.",
+    "Avengers: Secret Wars is dated for December seventeenth, twenty twenty-seven.",
+    "That's three hundred sixty-four days after Doomsday. The exact same gap as Infinity War to Endgame.",
+    "So whatever happens on Friday, the story doesn't end there. Doomsday is built to set up the next one.",
+    "Which means the ending is the part to protect from spoilers most."
+   ]
+  },
+  {
+   "scene": "verdict",
+   "big": "THEATER OR WAIT?",
+   "sub": "our take",
+   "lines": [
+    "So, theater or wait for streaming?",
+    "If you care about the premium screens, book now. Those went first, back in July.",
+    "If you're curious about the record, watch Sunday's estimate against three hundred sixty million, not Endgame's.",
+    "If you'd rather avoid crowds and spoilers, the weekday matinees after the first weekend are your best bet, and the screens will be the same.",
+    "And if the forecasts are this far apart, nobody really knows. Which is kind of the fun part."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Theater or streaming? Tell us below.",
+    "Subscribe for the numbers behind gaming and pop culture."
+   ]
+  }
+ ]
+}
