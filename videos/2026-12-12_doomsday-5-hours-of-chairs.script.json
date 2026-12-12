@@ -1,0 +1,67 @@
+{
+ "topic_label": "BY THE NUMBERS \u2022 DOOMSDAY",
+ "lens": "movies",
+ "voice": "af_heart",
+ "list_total": 3,
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "5H 27M",
+   "sub": "of empty chairs",
+   "media": {
+    "src": "/home/claude/media/p_disneymovies_avengers_doomsday_final_poster_6418ce17.jpeg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "Marvel revealed this cast with chairs.",
+    "It took five and a half hours."
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "27 NAMES",
+   "sub": "one chair at a time (Mar 26, 2025)",
+   "lines": [
+    "One. Twenty-seven names, one chair at a time.",
+    "Two hundred seventy-five million views. Marvel's biggest livestream ever."
+   ]
+  },
+  {
+   "scene": "2",
+   "big": "$50M",
+   "sub": "sold, 100 days before release",
+   "media": {
+    "src": "/home/claude/media/g_disneymovies_avengers_doomsday_1_9269927f.jpeg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "Two. In September, Disney's finance chief said fifty million dollars of tickets were already sold.",
+    "A hundred days out."
+   ]
+  },
+  {
+   "scene": "3",
+   "big": "2,793 DAYS",
+   "sub": "since Endgame (Apr 26, 2019)",
+   "bars": [
+    {
+     "label": "Infinity War to Endgame",
+     "value": 364,
+     "text": "364"
+    },
+    {
+     "label": "Endgame to Doomsday",
+     "value": 2793,
+     "text": "2,793"
+    }
+   ],
+   "lines": [
+    "Three. Friday ends a wait of two thousand seven hundred ninety-three days.",
+    "The last gap between Avengers movies was one year.",
+    "And all of it started with a room full of chairs."
+   ]
+  }
+ ]
+}
