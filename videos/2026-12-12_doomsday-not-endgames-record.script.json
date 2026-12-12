@@ -9,7 +9,7 @@
   {"scene": "track", "big": "$280M", "sub": "one tracking survey (NRG, via Deadline)", "media": {"src": "/home/claude/media/pp_avengersdoomsday_marvel_banner_desktop_3c5198a2.jpeg", "type": "image", "credit": "Marvel Studios / Disney"},
    "lines": ["One tracking survey has it opening at two hundred eighty million dollars."]},
   {"scene": "m1", "kind": "myth", "stamp": "NOT ANYMORE", "big": "ENDGAME $357M", "sub": "still the biggest opening ever?", "source": "AP • Euronews • Gulf News",
-   "lines": ["Endgame's three hundred fifty-seven million stood for seven years.", "Then in August, Spider-Man: Brand New Day opened to three hundred sixty."]},
+   "lines": ["Endgame's three hundred fifty-seven million stood for seven years.", "Then this summer, Spider-Man: Brand New Day opened to three hundred sixty."]},
   {"scene": "n1", "big": "$100M APART", "sub": "Doomsday opening forecasts", "bars": [{"label": "NRG survey", "value": 280, "text": "$280M"}, {"label": "Record (Brand New Day)", "value": 360, "text": "$360M"}, {"label": "BoxOfficePro (top)", "value": 400, "text": "$400M"}],
    "lines": ["So here's the split.", "One forecast has Doomsday eighty million short.", "Another has it taking the record by forty."]},
   {"scene": "fri", "big": "FRIDAY", "sub": "Dec 18 decides it", "media": {"src": "/home/claude/media/g_movies_avengersdoomsday_drdoom_poster_2f49df7d.jpeg", "type": "image", "credit": "Marvel Studios / Disney"},
