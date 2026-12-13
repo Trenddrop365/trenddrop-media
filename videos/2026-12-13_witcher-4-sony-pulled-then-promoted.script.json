@@ -1,0 +1,97 @@
+{
+ "topic_label": "WORTH THE HYPE? \u2022 WITCHER 4",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "tts_replace": {
+  "CD Projekt": "CD Projekt",
+  "PlayStation's": "PlayStation's",
+  "2028": "twenty twenty-eight"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "PULLED. NOW PROMOTED?",
+   "sub": "Sony + The Witcher 4",
+   "media": {
+    "src": "/home/claude/td/media/geralt_v.jpg",
+    "type": "image",
+    "credit": "CD Projekt Red"
+   },
+   "lines": [
+    "Sony once pulled CD Projekt's last game off its store.",
+    "Why's it selling Witcher 4?"
+   ]
+  },
+  {
+   "scene": "s1",
+   "big": "6 MONTHS",
+   "sub": "Cyberpunk 2077 off the PlayStation Store",
+   "media": {
+    "src": "/home/claude/td/media/cyberpunk_v.jpg",
+    "type": "image",
+    "credit": "CD Projekt Red"
+   },
+   "lines": [
+    "It pulled Cyberpunk after about a week.",
+    "For six months."
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "myth",
+   "big": "SONY OWNS IT",
+   "sub": "A marketing deal, signed Nov 24",
+   "source": "CD Projekt earnings call",
+   "note": "No game audio here",
+   "lines": [
+    "Does Sony own Witcher 4 now? No.",
+    "It's a marketing deal. Xbox and PC still get it."
+   ]
+  },
+  {
+   "scene": "m2",
+   "kind": "myth",
+   "stamp": "NOT SOON",
+   "big": "2028",
+   "sub": "CD Projekt's own target",
+   "bars": [
+    {
+     "label": "Witcher 2 to 3",
+     "value": 4,
+     "text": "4 YRS"
+    },
+    {
+     "label": "Witcher 3 to 4",
+     "value": 13,
+     "text": "13 YRS"
+    }
+   ],
+   "lines": [
+    "And it's twenty twenty-eight.",
+    "Thirteen years after Witcher 3."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "65M COPIES",
+   "sub": "Witcher 3, per CD Projekt",
+   "media": {
+    "src": "/home/claude/td/media/w4_v.jpg",
+    "type": "image",
+    "credit": "CD Projekt Red"
+   },
+   "lines": [
+    "Witcher 3 sold over sixty-five million.",
+    "Last launch, Sony gave refunds.",
+    "This time, its name's on the ads."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Worth the hype?",
+    "Subscribe for the numbers behind gaming and pop culture."
+   ]
+  }
+ ]
+}
