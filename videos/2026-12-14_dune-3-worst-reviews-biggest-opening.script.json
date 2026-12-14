@@ -1,0 +1,110 @@
+{
+ "topic_label": "BY THE NUMBERS \u2022 DUNE 3",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {
+  "Dune: Part Three": "Dune Part Three",
+  "IMAX": "eye-max"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "WORST REVIEWS.",
+   "sub": "Biggest opening?",
+   "media": {
+    "src": "/home/claude/td/media/d4.jpg",
+    "type": "image",
+    "credit": "Warner Bros."
+   },
+   "lines": [
+    "The worst-reviewed Dune movie could have the biggest opening."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "92% \u2192 77%",
+   "sub": "Rotten Tomatoes critics, as of Dec 10",
+   "bars": [
+    {
+     "label": "Dune (2021)",
+     "value": 83,
+     "text": "83%"
+    },
+    {
+     "label": "Part Two",
+     "value": 92,
+     "text": "92%"
+    },
+    {
+     "label": "Part Three",
+     "value": 77,
+     "text": "77%"
+    }
+   ],
+   "lines": [
+    "Part Two got ninety-two percent from critics.",
+    "Part Three? Around seventy-seven. Lowest of the three."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "UP TO $100M",
+   "sub": "US opening. Part Three: Boxoffice Pro forecast",
+   "bars": [
+    {
+     "label": "Dune (2021)",
+     "value": 41,
+     "text": "$41M"
+    },
+    {
+     "label": "Part Two",
+     "value": 82.5,
+     "text": "$82.5M"
+    },
+    {
+     "label": "Part Three",
+     "value": 100,
+     "text": "$85-100M"
+    }
+   ],
+   "lines": [
+    "But Part Two opened to eighty-two and a half million.",
+    "Boxoffice Pro has Part Three at up to a hundred."
+   ]
+  },
+  {
+   "scene": "s1",
+   "big": "SAME NIGHT",
+   "sub": "as Avengers: Doomsday, Dec 18",
+   "media": {
+    "src": "/home/claude/td/media/d3.jpg",
+    "type": "image",
+    "credit": "Warner Bros."
+   },
+   "lines": [
+    "On the same night as Avengers: Doomsday."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "THE IMAX SCREENS",
+   "sub": "Dune has them. Doomsday doesn't.",
+   "media": {
+    "src": "/home/claude/td/media/d6.jpg",
+    "type": "image",
+    "credit": "Warner Bros."
+   },
+   "lines": [
+    "Because Dune has the IMAX screens. Doomsday doesn't.",
+    "So the biggest screen might matter more than the reviews."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Forecasts aren't ticket sales.",
+    "Subscribe for the numbers behind gaming and pop culture."
+   ]
+  }
+ ]
+}
