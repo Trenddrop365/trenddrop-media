@@ -1,0 +1,99 @@
+{
+ "topic_label": "WORTH THE HYPE? • DOOMSDAY",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {
+  "MCU": "MCU"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "TRIUMPH? OR WORST?",
+   "sub": "Doomsday first reactions (spoiler-free)",
+   "media": {
+    "src": "/home/claude/td/media/hook.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "Doomsday's a triumph.",
+    "It's also the worst movie in the MCU."
+   ]
+  },
+  {
+   "scene": "split",
+   "big": "SPLIT",
+   "sub": "Same movie, same night",
+   "meter": 0.5,
+   "source": "reactions posted on X",
+   "lines": [
+    "Two early viewers posted that on Monday night."
+   ]
+  },
+  {
+   "scene": "pro",
+   "kind": "pro",
+   "big": "DOOM HITS",
+   "sub": "Downey Jr. gets the most praise",
+   "source": "TheWrap • Dark Horizons",
+   "lines": [
+    "What's getting the praise?",
+    "Robert Downey Junior's Doom."
+   ]
+  },
+  {
+   "scene": "con",
+   "kind": "con",
+   "big": "BUSY PLOT",
+   "sub": "“convoluted,” lots of exposition",
+   "source": "Nacionale • Yahoo",
+   "lines": [
+    "What's getting the complaints?",
+    "A crowded, convoluted story."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "$100M+",
+   "sub": "advance tickets, Doomsday + Dune 3",
+   "source": "AMC, Dec 14",
+   "lines": [
+    "But AMC says Doomsday and Dune already sold over a hundred million dollars of tickets."
+   ]
+  },
+  {
+   "scene": "rec",
+   "big": "AMC RECORD",
+   "sub": "highest presales ever",
+   "media": {
+    "src": "/home/claude/td/media/g_disneymovies_avengers_doomsday_3_0ad5c6ab.jpeg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "That's a record for the chain."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "0 FULL REVIEWS",
+   "sub": "of Doomsday at that point",
+   "lines": [
+    "And full Doomsday reviews weren't out yet. They land Tuesday afternoon."
+   ]
+  },
+  {
+   "scene": "loop",
+   "big": "ALREADY PAID",
+   "sub": "Opens Friday, Dec 18",
+   "media": {
+    "src": "/home/claude/td/media/loop.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "So a lot of fans already paid to find out if..."
+   ]
+  }
+ ]
+}

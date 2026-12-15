@@ -1,0 +1,108 @@
+{
+ "topic_label": "BY THE NUMBERS • SKYDIVE",
+ "lens": "tech",
+ "voice": "af_heart",
+ "tts_replace": {
+  "ChatGPT": "Chat GPT"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "$500 A MONTH",
+   "sub": "for 2.7 hours a week?",
+   "lines": [
+    "Five hundred dollars a month.",
+    "Under three hours a week."
+   ]
+  },
+  {
+   "scene": "what",
+   "big": "IT RUNS YOUR MAC",
+   "media": {
+    "src": "/home/claude/td/media/sky4.jpg",
+    "type": "post",
+    "credit": "OpenAI",
+    "label": "IMAGE"
+   },
+   "lines": [
+    "That's ChatGPT's new Skydive, at top speed.",
+    "It clicks and types on your Mac while you talk."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "11 MIN → 2",
+   "sub": "average task in OpenAI's test",
+   "bars": [
+    {
+     "label": "Old computer use",
+     "value": 11,
+     "text": "11 MIN"
+    },
+    {
+     "label": "Skydive",
+     "value": 2,
+     "text": "2 MIN"
+    }
+   ],
+   "lines": [
+    "OpenAI says an eleven minute job now takes about two."
+   ]
+  },
+  {
+   "scene": "how",
+   "big": "IT WATCHES LIVE",
+   "media": {
+    "src": "/home/claude/td/media/sky1.png",
+    "type": "post",
+    "credit": "OpenAI",
+    "label": "IMAGE"
+   },
+   "lines": [
+    "Because it watches your screen like a video."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "HOURS A WEEK",
+   "sub": "if you spend it all on Skydive",
+   "bars": [
+    {
+     "label": "$100 plan",
+     "value": 5,
+     "text": "5 H"
+    },
+    {
+     "label": "$500 plan",
+     "value": 25,
+     "text": "25 H"
+    },
+    {
+     "label": "$500 plan, fastest mode",
+     "value": 2.7,
+     "text": "2.7 H"
+    }
+   ],
+   "lines": [
+    "The five hundred dollar plan gets about twenty-five hours a week.",
+    "Turn on the fastest mode? Two point seven."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "1.5X THE SPEED",
+   "sub": "9X the burn",
+   "source": "our math, OpenAI's figures",
+   "lines": [
+    "So you go about one and a half times faster.",
+    "And burn through your week nine times quicker."
+   ]
+  },
+  {
+   "scene": "cta",
+   "lines": [
+    "Subscribe for the numbers behind gaming and pop culture."
+   ]
+  }
+ ]
+}
