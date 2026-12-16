@@ -1,0 +1,132 @@
+{
+ "topic_label": "BY THE NUMBERS • GTA 6",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "tts_replace": {
+  "GTA 6": "GTA six",
+  "GTA 4": "GTA four",
+  "Red Dead 2": "Red Dead two"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "105,033 COWBOYS",
+   "sub": "and no GTA 6 on PC",
+   "media": {
+    "src": "/home/claude/td/media/b_hook.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "GTA 6 isn't on PC.",
+    "So a cowboy game just broke its record."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "RED DEAD 2",
+   "sub": "daily peak players on Steam",
+   "source": "SteamDB",
+   "bars": [
+    {
+     "label": "Typical October peak",
+     "value": 45,
+     "text": "40-50K"
+    },
+    {
+     "label": "Nov 22, GTA 6 weekend",
+     "value": 69.8,
+     "text": "70K"
+    },
+    {
+     "label": "Nov 29, all-time record",
+     "value": 105,
+     "text": "105K"
+    }
+   ],
+   "lines": [
+    "Red Dead 2 went from under fifty thousand players, to a hundred and five thousand."
+   ]
+  },
+  {
+   "scene": "sale",
+   "big": "75% OFF",
+   "sub": "The sale started Nov 24",
+   "media": {
+    "src": "/home/claude/td/media/b_sale.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "Sure, it was on sale.",
+    "But it hit seventy thousand before the discount."
+   ]
+  },
+  {
+   "scene": "g4",
+   "big": "GTA 4: 14,457",
+   "sub": "a new record, 3 days after GTA 6",
+   "media": {
+    "src": "/home/claude/td/media/b_gta4.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "GTA 4 set a record too.",
+    "That one's from two thousand eight."
+   ]
+  },
+  {
+   "scene": "g1",
+   "big": "9 PEOPLE",
+   "sub": "the first GTA's best Steam crowd since 2018",
+   "source": "Insider Gaming",
+   "lines": [
+    "Even the very first GTA had its biggest crowd in eight years.",
+    "Nine people."
+   ]
+  },
+  {
+   "scene": "rev",
+   "big": "STEAM: −2.7%",
+   "sub": "November estimate. First drop in its data, since 2021",
+   "source": "Alinea Analytics",
+   "bars": [
+    {
+     "label": "November 2025",
+     "value": 1.63,
+     "text": "$1.63B"
+    },
+    {
+     "label": "November 2026",
+     "value": 1.59,
+     "text": "$1.59B"
+    }
+   ],
+   "lines": [
+    "Meanwhile, one analyst says Steam's November sales fell for the first time."
+   ]
+  },
+  {
+   "scene": "pay",
+   "big": "NOT EVEN ON STEAM",
+   "sub": "and it may have dented Steam",
+   "lines": [
+    "And he points to a game Steam doesn't even sell."
+   ]
+  },
+  {
+   "scene": "sub",
+   "big": "THE NUMBERS BEHIND GAMING",
+   "sub": "Subscribe • @TrendDrop365",
+   "media": {
+    "src": "/home/claude/td/media/b_end.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "Subscribe for the numbers behind gaming."
+   ]
+  }
+ ]
+}

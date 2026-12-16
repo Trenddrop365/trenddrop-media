@@ -1,0 +1,127 @@
+{
+ "topic_label": "WORTH THE HYPE? • DOOMSDAY",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {
+  "2.4": "two point four"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "WORST AVENGERS SCORE",
+   "sub": "Doomsday reviews (spoiler-free)",
+   "media": {
+    "src": "/home/claude/td/media/a_hook.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "Doomsday just got the worst Avengers score ever.",
+    "It might not matter until Christmas."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "94% → ~50%",
+   "sub": "Rotten Tomatoes critics, Dec 15",
+   "bars": [
+    {
+     "label": "Endgame",
+     "value": 94,
+     "text": "94%"
+    },
+    {
+     "label": "Age of Ultron (old low)",
+     "value": 75,
+     "text": "75%"
+    },
+    {
+     "label": "Doomsday",
+     "value": 50,
+     "text": "~50%"
+    }
+   ],
+   "lines": [
+    "About fifty percent.",
+    "Endgame got ninety-four."
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "myth",
+   "big": "50% = 5/10",
+   "sub": "It's the share of positive reviews",
+   "source": "Rotten Tomatoes",
+   "lines": [
+    "That's not five out of ten, though.",
+    "It means half the critics liked it."
+   ]
+  },
+  {
+   "scene": "paid",
+   "big": "$240M SOLD",
+   "sub": "U.S. + Canada presales, reportedly a record",
+   "source": "Deadline, via reports",
+   "media": {
+    "src": "/home/claude/td/media/a_paid.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "And fans have reportedly bought two hundred forty million dollars of tickets already."
+   ]
+  },
+  {
+   "scene": "when",
+   "big": "WEEKEND TWO",
+   "sub": "December 25 to 27",
+   "lines": [
+    "So where could bad reviews hurt?",
+    "Weekend two. Christmas."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "HOW LONG IT LASTS",
+   "sub": "total run ÷ opening weekend, U.S. + Canada",
+   "bars": [
+    {
+     "label": "Endgame • 94%",
+     "value": 2.4,
+     "text": "2.4X"
+    },
+    {
+     "label": "Quantumania • 46%",
+     "value": 2.02,
+     "text": "2.0X"
+    }
+   ],
+   "lines": [
+    "Endgame made 2.4 times its opening.",
+    "Marvel's Quantumania only doubled."
+   ]
+  },
+  {
+   "scene": "pay",
+   "big": "$115M GAP",
+   "sub": "on a $300M opening. Reviews aren't the only factor.",
+   "source": "our math, Box Office Mojo data",
+   "lines": [
+    "If Doomsday opens to three hundred million, that gap's about a hundred fifteen."
+   ]
+  },
+  {
+   "scene": "loop",
+   "big": "THE REAL TEST",
+   "sub": "isn't Friday",
+   "media": {
+    "src": "/home/claude/td/media/a_loop.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "That's what's on the line, now that..."
+   ]
+  }
+ ]
+}
