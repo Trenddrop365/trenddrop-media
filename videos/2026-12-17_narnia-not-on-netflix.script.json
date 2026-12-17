@@ -1,0 +1,116 @@
+{
+ "topic_label": "WORTH THE HYPE? • NARNIA",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {
+  "moviegoing": "movie going"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "NOT ON NETFLIX?",
+   "sub": "Narnia, opening Feb 12",
+   "media": {
+    "src": "/home/claude/td/media/a_hook.jpg",
+    "type": "image",
+    "credit": "Netflix"
+   },
+   "lines": [
+    "Netflix's new Narnia won't open on Netflix.",
+    "Why?"
+   ]
+  },
+  {
+   "scene": "wait",
+   "big": "49 DAYS",
+   "sub": "in theaters Feb 12, on Netflix April 2",
+   "source": "Netflix",
+   "lines": [
+    "You'd wait forty-nine days to stream it."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "2 WEEKS → 7",
+   "sub": "theaters only, before Netflix",
+   "source": "TheWrap, Boxoffice Pro",
+   "bars": [
+    {
+     "label": "First plan, IMAX only",
+     "value": 14,
+     "text": "2 WEEKS"
+    },
+    {
+     "label": "Now, every kind of theater",
+     "value": 49,
+     "text": "7 WEEKS"
+    }
+   ],
+   "lines": [
+    "The first plan was two weeks, and only in IMAX."
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "fact",
+   "stamp": "HE SAID IT",
+   "big": "“OUTMODED”",
+   "sub": "moviegoing, “for most people, not for everybody”",
+   "source": "Ted Sarandos, TIME100, April 2025",
+   "lines": [
+    "And this is the company whose boss called moviegoing",
+    "outmoded, for most people."
+   ]
+  },
+  {
+   "scene": "money",
+   "big": "$700M+",
+   "sub": "the 2005 Narnia, in theaters worldwide",
+   "media": {
+    "src": "/home/claude/td/media/a_kids.jpg",
+    "type": "image",
+    "credit": "Netflix",
+    "label": "NEW MOVIE"
+   },
+   "lines": [
+    "But the 2005 Narnia made over seven hundred million."
+   ]
+  },
+  {
+   "scene": "m2",
+   "kind": "myth",
+   "big": "NETFLIX'S NEW RULE",
+   "sub": "“That's what we're testing in Narnia”",
+   "source": "Ted Sarandos, December 2026",
+   "lines": [
+    "So is this Netflix's new rule?",
+    "Nope. He calls it a test."
+   ]
+  },
+  {
+   "scene": "pay1",
+   "big": "TICKET SALES?",
+   "sub": "not the number he's watching most",
+   "lines": [
+    "And the score that matters most to him isn't ticket sales."
+   ]
+  },
+  {
+   "scene": "pay2",
+   "big": "PRESS PLAY",
+   "sub": "“...really will matter is how we perform on Netflix”",
+   "source": "Ted Sarandos, December 2026",
+   "lines": [
+    "It's who still presses play at home."
+   ]
+  },
+  {
+   "scene": "sub",
+   "big": "WORTH THE HYPE?",
+   "sub": "Subscribe • @TrendDrop365",
+   "lines": [
+    "Subscribe, and we'll check what's worth the hype."
+   ]
+  }
+ ]
+}

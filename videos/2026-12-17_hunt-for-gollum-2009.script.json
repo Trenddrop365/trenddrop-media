@@ -1,0 +1,109 @@
+{
+ "topic_label": "BY THE NUMBERS • GOLLUM",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "OUT SINCE 2009?",
+   "sub": "The Hunt for Gollum",
+   "media": {
+    "src": "/home/claude/td/media/b_hook.jpg",
+    "type": "image",
+    "credit": "Warner Bros."
+   },
+   "lines": [
+    "The Hunt for Gollum came out in 2009.",
+    "So what's this new trailer?"
+   ]
+  },
+  {
+   "scene": "cost",
+   "big": "$5,000",
+   "sub": "the 2009 movie's whole budget, about £3,000",
+   "source": "director Chris Bouchard",
+   "lines": [
+    "The first one cost about five thousand dollars."
+   ]
+  },
+  {
+   "scene": "crew",
+   "big": "140+ VOLUNTEERS",
+   "sub": "a 39-minute fan film, no studio",
+   "source": "the filmmakers",
+   "lines": [
+    "Fans made it. Over a hundred forty volunteers."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "FAN FILM VS WARNER",
+   "sub": "YouTube views",
+   "bars": [
+    {
+     "label": "Fan film, 2009 to May 2024",
+     "value": 13.7,
+     "text": "13.7M"
+    },
+    {
+     "label": "Warner's teaser, 2 days",
+     "value": 15.0,
+     "text": "15M"
+    }
+   ],
+   "lines": [
+    "It's been watched over thirteen million times.",
+    "Warner's teaser hit fifteen, in two days."
+   ]
+  },
+  {
+   "scene": "block",
+   "big": "BLOCKED",
+   "sub": "a Warner copyright claim on YouTube, May 2024",
+   "source": "NZ Herald, MovieWeb",
+   "lines": [
+    "When Warner announced its version,",
+    "the fan film got blocked on YouTube."
+   ]
+  },
+  {
+   "scene": "back",
+   "big": "RESTORED",
+   "sub": "the block was reportedly an error",
+   "source": "THR, via GameSpot",
+   "lines": [
+    "Fans pushed back, and it returned."
+   ]
+  },
+  {
+   "scene": "pay",
+   "big": "SAME HUNT",
+   "media": {
+    "src": "/home/claude/td/media/b_pay.jpg",
+    "type": "image",
+    "credit": "Warner Bros."
+   },
+   "lines": [
+    "So it's the same hunt, with the same title."
+   ]
+  },
+  {
+   "scene": "pay2",
+   "big": "FREE VS 2027",
+   "sub": "fan film on YouTube now, Warner's on Dec 17, 2027",
+   "lines": [
+    "One's free tonight.",
+    "The other's a year away."
+   ]
+  },
+  {
+   "scene": "sub",
+   "big": "BY THE NUMBERS",
+   "sub": "Subscribe • @TrendDrop365",
+   "lines": [
+    "Subscribe for the numbers behind pop culture."
+   ]
+  }
+ ]
+}
