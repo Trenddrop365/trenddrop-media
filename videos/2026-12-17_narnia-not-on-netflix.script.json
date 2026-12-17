@@ -3,7 +3,8 @@
  "lens": "movies",
  "voice": "af_heart",
  "tts_replace": {
-  "moviegoing": "movie going"
+  "moviegoing": "movie going",
+  "IMAX": "eye-max"
  },
  "scenes": [
   {
@@ -26,7 +27,7 @@
    "sub": "in theaters Feb 12, on Netflix April 2",
    "source": "Netflix",
    "lines": [
-    "You'd wait forty-nine days to stream it."
+    "You'd wait forty-nine days just to stream it."
    ]
   },
   {
@@ -101,7 +102,7 @@
    "sub": "“...really will matter is how we perform on Netflix”",
    "source": "Ted Sarandos, December 2026",
    "lines": [
-    "It's who still presses play at home."
+    "It's who still presses play at home, in April."
    ]
   },
   {
