@@ -1,0 +1,130 @@
+{
+ "topic_label": "BY THE NUMBERS \u2022 GTA 6",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "tts_replace": {
+  "GTA 6": "GTA six",
+  "GTA V": "GTA five",
+  "PS5": "PS five"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "#1 EVER",
+   "sub": "PS5 + XBOX, UNDER 2 WEEKS",
+   "media": {
+    "src": "/home/claude/td/media2/g5.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "In under two weeks, GTA 6 outsold every PS5 game ever made."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "BIGGEST US LAUNCH",
+   "sub": "In dollars. Circana, Nov 2026",
+   "note": "US dollar sales, Circana",
+   "media": {
+    "src": "/home/claude/td/media2/g1c.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "Circana says it's the biggest US game launch ever, in dollars.",
+    "And it only counted ten days of sales."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "$7.14B",
+   "sub": "US game spending, November",
+   "bars": [
+    {
+     "label": "NOV 2020 (LOCKDOWN)",
+     "value": 6.97,
+     "text": "$6.97B"
+    },
+    {
+     "label": "NOV 2026",
+     "value": 7.14,
+     "text": "$7.14B"
+    }
+   ],
+   "lines": [
+    "That pushed November spending to seven point one four billion.",
+    "The old record was set in lockdown, in 2020."
+   ]
+  },
+  {
+   "scene": "n3",
+   "big": "93%",
+   "sub": "of the top 10's sales: GTA 6 + Ocarina",
+   "bars": [
+    {
+     "label": "THE OTHER 8 GAMES",
+     "value": 7,
+     "text": "UNDER 7%"
+    },
+    {
+     "label": "GTA 6 + OCARINA REMAKE",
+     "value": 93,
+     "text": "93%+"
+    }
+   ],
+   "lines": [
+    "Two games made over ninety-three percent of the top ten's sales.",
+    "GTA 6, and Nintendo's Ocarina remake."
+   ]
+  },
+  {
+   "scene": "n4",
+   "big": "XBOX +207%",
+   "sub": "Hardware dollar sales vs Nov 2025",
+   "bars": [
+    {
+     "label": "PS5",
+     "value": 26,
+     "text": "+26%"
+    },
+    {
+     "label": "XBOX SERIES",
+     "value": 207,
+     "text": "+207%"
+    }
+   ],
+   "lines": [
+    "Xbox hardware sales jumped two hundred seven percent.",
+    "Partly because last November was so weak."
+   ]
+  },
+  {
+   "scene": "pay",
+   "big": "GTA V: #18 \u2192 #9",
+   "sub": "A 2013 game. Average price: $23",
+   "media": {
+    "src": "/home/claude/td/media2/g6.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "And GTA V, from 2013, jumped back into the top ten.",
+    "Its average price? Twenty-three dollars.",
+    "The new game made the old one sell again."
+   ]
+  },
+  {
+   "scene": "sub",
+   "big": "BY THE NUMBERS",
+   "media": {
+    "src": "/home/claude/td/media2/g5.jpg",
+    "type": "image",
+    "credit": "Rockstar Games"
+   },
+   "lines": [
+    "Subscribe for the numbers behind gaming and pop culture."
+   ]
+  }
+ ]
+}
