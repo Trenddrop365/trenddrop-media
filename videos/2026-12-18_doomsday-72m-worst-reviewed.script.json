@@ -1,0 +1,131 @@
+{
+ "topic_label": "BY THE NUMBERS \u2022 DOOMSDAY",
+ "lens": "movies",
+ "voice": "af_heart",
+ "list_total": 5,
+ "tts_replace": {
+  "Doomsday": "Doomsday"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "$72M+",
+   "sub": "ONE NIGHT. WORST REVIEWS.",
+   "media": {
+    "src": "/home/claude/td/media/doom.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "The worst-reviewed Avengers just made seventy-two million in one night."
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "0 WEDNESDAY SHOWS",
+   "sub": "Thursday only, per Deadline",
+   "note": "Spoiler-free",
+   "media": {
+    "src": "/home/claude/td/media/d12_917b0588.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "One. No Wednesday fan shows.",
+    "Every dollar came on Thursday."
+   ]
+  },
+  {
+   "scene": "2",
+   "big": "SPIDER-MAN HAD HELP",
+   "sub": "Brand New Day's $72M had $4M from Wednesday",
+   "bars": [
+    {
+     "label": "BRAND NEW DAY, THURSDAY",
+     "value": 68,
+     "text": "$68M"
+    },
+    {
+     "label": "DOOMSDAY, THURSDAY",
+     "value": 72,
+     "text": "$72M+"
+    }
+   ],
+   "lines": [
+    "Two. Spider-Man: Brand New Day held the record, at seventy-two too.",
+    "But four million of that came on Wednesday."
+   ]
+  },
+  {
+   "scene": "3",
+   "big": "+$12M VS ENDGAME",
+   "sub": "Reviews: 94% vs about half that",
+   "bars": [
+    {
+     "label": "ENDGAME PREVIEWS",
+     "value": 60,
+     "text": "$60M"
+    },
+    {
+     "label": "DOOMSDAY PREVIEWS",
+     "value": 72,
+     "text": "$72M+"
+    }
+   ],
+   "lines": [
+    "Three. Endgame made sixty.",
+    "Endgame's reviews were ninety-four percent. Doomsday's sit around half that."
+   ]
+  },
+  {
+   "scene": "4",
+   "big": "DUNE 3: $19M",
+   "sub": "Same night. 83% of seats went to these two.",
+   "bars": [
+    {
+     "label": "THE AVENGERS (2012)",
+     "value": 18.7,
+     "text": "$18.7M"
+    },
+    {
+     "label": "DUNE: PART THREE",
+     "value": 19,
+     "text": "$19M+"
+    }
+   ],
+   "lines": [
+    "Four. Dune Part Three opened the same night, with nineteen million.",
+    "That's more than the first Avengers made in previews.",
+    "And these two films hold eighty-three percent of this weekend's seats."
+   ]
+  },
+  {
+   "scene": "5",
+   "big": "$400M?",
+   "sub": "Record: $360M (Brand New Day)",
+   "media": {
+    "src": "/home/claude/td/media/d1_9269927f.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "Five. Trackers expect about four hundred million this weekend.",
+    "The record is three sixty.",
+    "No movie has ever opened at four hundred.",
+    "So the worst-reviewed Avengers could open bigger than any movie ever."
+   ]
+  },
+  {
+   "scene": "sub",
+   "big": "BY THE NUMBERS",
+   "media": {
+    "src": "/home/claude/td/media/d7_02a1ebff.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "Subscribe for the numbers behind gaming and pop culture."
+   ]
+  }
+ ]
+}
