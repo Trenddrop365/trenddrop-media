@@ -1,0 +1,141 @@
+{
+ "topic_label": "WORTH THE HYPE? • HOT 100",
+ "lens": "music",
+ "voice": "af_heart",
+ "tts_replace": {
+  "Choosin'": "Choosin",
+  "No. 1": "number one"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "30 WEEKS. NOT TOP 10?",
+   "lines": [
+    "Thirty weeks at number one.",
+    "Now it's not even top ten."
+   ]
+  },
+  {
+   "scene": "why",
+   "big": "CHOOSIN' TEXAS",
+   "sub": "Ella Langley's record run",
+   "source": "Billboard Hot 100",
+   "lines": [
+    "Ella Langley's Choosin' Texas ran the whole year.",
+    "So what knocked it out?"
+   ]
+  },
+  {
+   "scene": "e1",
+   "big": "10 OF 10",
+   "sub": "Christmas songs fill the whole top 10",
+   "media": {
+    "src": "/home/claude/td/media/xmas1.mp4",
+    "type": "video",
+    "start": 1,
+    "max": 4,
+    "credit": "Stock: Necla Aydın / Pexels"
+   },
+   "lines": [
+    "Christmas.",
+    "Every song in this week's top ten is a Christmas song."
+   ]
+  },
+  {
+   "scene": "con1",
+   "kind": "con",
+   "big": "FROM 1957",
+   "sub": "the oldest: Jingle Bell Rock",
+   "source": "Billboard Hot 100, chart dated Dec 19",
+   "lines": [
+    "The oldest one came out in nineteen fifty-seven."
+   ]
+  },
+  {
+   "scene": "con2",
+   "kind": "con",
+   "big": "34.5M",
+   "sub": "US streams in one week, Mariah's song alone",
+   "source": "Billboard, tracking week Dec 4-10",
+   "lines": [
+    "And Mariah's song alone pulled thirty-four and a half million US streams in one week."
+   ]
+  },
+  {
+   "scene": "pro1",
+   "kind": "pro",
+   "big": "30 WEEKS",
+   "sub": "the most weeks at No. 1, ever",
+   "source": "Billboard via Forbes",
+   "lines": [
+    "But here's the thing.",
+    "Thirty weeks at number one is the all-time record."
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "8 CHRISTMASES",
+   "sub": "for Mariah's 24 weeks at No. 1",
+   "bars": [
+    {
+     "label": "Mariah: 8 holiday seasons",
+     "value": 24,
+     "text": "24 WKS"
+    },
+    {
+     "label": "Langley: 1 year",
+     "value": 30,
+     "text": "30 WKS"
+    }
+   ],
+   "lines": [
+    "Mariah's Christmas song needed eight holiday seasons",
+    "to rack up twenty-four weeks.",
+    "Langley got thirty in one year."
+   ]
+  },
+  {
+   "scene": "pro2",
+   "kind": "pro",
+   "big": "1 SONG",
+   "sub": "Drake's old one-year record: 29 weeks, 3 songs (2018)",
+   "media": {
+    "src": "/home/claude/td/media/country.mp4",
+    "type": "video",
+    "start": 0,
+    "max": 4,
+    "credit": "Stock: khezez / Pexels"
+   },
+   "lines": [
+    "Drake's old record for one year was twenty-nine weeks,",
+    "with three songs. She did it with one."
+   ]
+  },
+  {
+   "scene": "verdict",
+   "big": "WORTH IT",
+   "meter": 0.9,
+   "sub": "it took ten Christmas classics to stop it",
+   "media": {
+    "src": "/home/claude/td/media/xmas2.mp4",
+    "type": "video",
+    "start": 2,
+    "max": 4,
+    "credit": "Stock: kaboompics / Pexels"
+   },
+   "lines": [
+    "So, worth the hype? Yes.",
+    "It took ten Christmas classics to stop it."
+   ]
+  },
+  {
+   "scene": "sub",
+   "big": "WORTH THE HYPE?",
+   "sub": "Subscribe • @TrendDrop365",
+   "lines": [
+    "Subscribe. We check what's worth the hype,",
+    "with the numbers behind pop culture."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "topic_label": "WORTH THE HYPE? • HALO MOVIE",
+ "lens": "gaming",
+ "voice": "af_heart",
+ "tts_replace": {
+  "Blomkamp": "Blom-kamp",
+  "Paramount+": "Paramount plus"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "20 YEARS LATE?",
+   "sub": "the \"first-ever\" Halo movie",
+   "media": {
+    "src": "/home/claude/td/media/halo_chief.jpg",
+    "type": "image",
+    "credit": "Halo Studios / Xbox"
+   },
+   "lines": [
+    "Twenty years ago, Peter Jackson tried to make a Halo movie.",
+    "Xbox just called this one the first-ever."
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "half",
+   "big": "\"FIRST-EVER\"",
+   "sub": "first made, maybe. Not first tried: Peter Jackson, 2005-06",
+   "source": "GameSpot; Generation Xbox (book)",
+   "lines": [
+    "First-ever? First made, maybe. Not first tried.",
+    "Jackson was producing it,",
+    "with a young director named Neill Blomkamp."
+   ]
+  },
+  {
+   "scene": "money",
+   "big": "$10M + 15%",
+   "sub": "of the box office: Microsoft's reported ask",
+   "source": "the book Generation Xbox, via Wired",
+   "lines": [
+    "According to the book Generation Xbox, Microsoft wanted ten million dollars,",
+    "plus fifteen percent of the box office.",
+    "In 2006, the deal fell apart."
+   ]
+  },
+  {
+   "scene": "d9",
+   "big": "DISTRICT 9",
+   "sub": "made \"out of the ruins\" of Halo; a Best Picture nominee",
+   "source": "Neill Blomkamp to GameSpot",
+   "lines": [
+    "So Blomkamp made District 9 instead.",
+    "Out of the ruins of Halo, he says.",
+    "It got a Best Picture nomination."
+   ]
+  },
+  {
+   "scene": "show",
+   "big": "2 SEASONS",
+   "sub": "then Paramount+ canceled the Halo show (July 2024)",
+   "source": "Variety; The Hollywood Reporter",
+   "media": {
+    "src": "/home/claude/td/media/halo_chief.jpg",
+    "type": "image",
+    "credit": "Halo Studios / Xbox"
+   },
+   "lines": [
+    "Then Halo finally got a TV show, on Paramount plus.",
+    "It was canceled after two seasons."
+   ]
+  },
+  {
+   "scene": "pay",
+   "kind": "fact",
+   "stamp": "FACT",
+   "big": "SAME COMPANY",
+   "sub": "owns Paramount, and Warner Bros. since Oct 2026",
+   "source": "Xbox Wire; Axios; AP",
+   "media": {
+    "src": "/home/claude/td/media/xbox_skydance.jpg",
+    "type": "post",
+    "credit": "Xbox Wire, Dec 18"
+   },
+   "lines": [
+    "And who's making the new movie? Skydance.",
+    "Skydance now owns Paramount,",
+    "the company that canceled the show."
+   ]
+  },
+  {
+   "scene": "sub",
+   "big": "WORTH THE HYPE?",
+   "sub": "Subscribe • @TrendDrop365",
+   "lines": [
+    "Subscribe for the numbers behind gaming and pop culture."
+   ]
+  }
+ ]
+}
