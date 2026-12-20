@@ -1,0 +1,88 @@
+{
+ "topic_label": "BY THE NUMBERS \u2022 DOOMSDAY",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {
+  "IMAX": "eye-max"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "$180M. NO IMAX.",
+   "sub": "Avengers: Doomsday, Friday",
+   "media": {
+    "src": "/home/claude/td/media/variety_card.png",
+    "type": "post",
+    "credit": "Variety, Dec 19"
+   },
+   "lines": [
+    "Avengers: Doomsday just had the biggest opening day ever.",
+    "With no IMAX screens?"
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "$180M",
+   "sub": "biggest opening day ever (US)",
+   "source": "Variety; The Hollywood Reporter",
+   "bars": [
+    {
+     "label": "Endgame, 2019",
+     "value": 156.7,
+     "text": "$157M"
+    },
+    {
+     "label": "Spider-Man: Brand New Day, July",
+     "value": 168,
+     "text": "$168M"
+    },
+    {
+     "label": "Avengers: Doomsday",
+     "value": 180,
+     "text": "$180M"
+    }
+   ],
+   "lines": [
+    "A hundred eighty million dollars in one day.",
+    "Spider-Man set the old record this summer. A hundred sixty-eight."
+   ]
+  },
+  {
+   "scene": "imax",
+   "big": "DUNE GOT IMAX",
+   "sub": "Doomsday: no U.S. IMAX",
+   "media": {
+    "src": "/home/claude/td/media/imax_card.png",
+    "type": "post",
+    "credit": "Just Jared, Dec 15"
+   },
+   "lines": [
+    "Dune: Part Three took America's IMAX screens.",
+    "Same night, same holiday weekend."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "4.5X",
+   "sub": "Friday: Doomsday vs. Dune",
+   "source": "Variety",
+   "bars": [
+    {
+     "label": "Dune: Part Three (with IMAX)",
+     "value": 40,
+     "text": "$40M"
+    },
+    {
+     "label": "Avengers: Doomsday (no IMAX)",
+     "value": 180,
+     "text": "$180M"
+    }
+   ],
+   "lines": [
+    "Dune made forty million on Friday.",
+    "Doomsday made four and a half times that.",
+    "Without the biggest screens in the country."
+   ]
+  }
+ ]
+}

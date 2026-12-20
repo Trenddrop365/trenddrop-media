@@ -1,0 +1,109 @@
+{
+ "topic_label": "WORTH THE HYPE? \u2022 META MUSE",
+ "lens": "tech",
+ "voice": "af_heart",
+ "tts_replace": {
+  "thirty-first": "thirty first"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "NO ADS?",
+   "sub": "Meta's Muse AI agent, Sept 8",
+   "media": {
+    "src": "/home/claude/td/media/muse_quote_card.png",
+    "type": "post",
+    "credit": "Meta Newsroom, Sept 8, 2026"
+   },
+   "lines": [
+    "Meta promised Muse stays out of its ads.",
+    "So why is Instagram getting your interests?"
+   ]
+  },
+  {
+   "scene": "default",
+   "big": "ON BY DEFAULT",
+   "sub": "for new Muse users",
+   "lines": [
+    "The new Interests switch is on by default",
+    "for new users who have Facebook or Instagram."
+   ],
+   "media": {
+    "src": "/home/claude/td/media/macrumors_crop.png",
+    "type": "post",
+    "credit": "MacRumors, citing Axios, Dec 18"
+   }
+  },
+  {
+   "scene": "m1",
+   "kind": "half",
+   "big": "\"WE DON'T SHARE YOUR CHATS\"",
+   "sub": "true: it shares a summary of your interests instead",
+   "source": "Meta Newsroom, Sept 8; Meta, Dec 18",
+   "lines": [
+    "Meta says it still doesn't share your chats.",
+    "Technically true. It shares a summary instead.",
+    "What you like, and what you shop for."
+   ]
+  },
+  {
+   "scene": "m2",
+   "kind": "myth",
+   "big": "TURN IT OFF = GONE",
+   "sub": "new sharing stops; what Meta has, it may keep using",
+   "source": "Axios via MacRumors",
+   "lines": [
+    "Turn it off, and new sharing stops.",
+    "But Meta may keep using what it already has."
+   ]
+  },
+  {
+   "scene": "m3",
+   "kind": "half",
+   "big": "\"IT'S OPTIONAL\"",
+   "sub": "no promise of the same features, prices or limits if you say no",
+   "source": "Vishal Shah, Meta, to Axios",
+   "lines": [
+    "Optional? Meta's AI products chief",
+    "wouldn't promise the same features, prices or limits",
+    "if you say no."
+   ]
+  },
+  {
+   "scene": "days",
+   "big": "101 DAYS",
+   "sub": "from \"no ads\" promise to the ad switch",
+   "bars": [
+    {
+     "label": "Promise to switch",
+     "value": 101,
+     "text": "101 DAYS"
+    },
+    {
+     "label": "Switch to first ads (earliest)",
+     "value": 103,
+     "text": "103 DAYS"
+    }
+   ],
+   "source": "Meta; ads no earlier than March 31, 2027",
+   "lines": [
+    "That promise lasted a hundred and one days.",
+    "Ads using it start no earlier than March thirty-first."
+   ]
+  },
+  {
+   "scene": "pay",
+   "kind": "fact",
+   "stamp": "FACT",
+   "big": "NO OPT-OUT",
+   "sub": "Meta AI chats help pick your ads since Dec 16, 2025 (not in EU, UK, S. Korea)",
+   "source": "Meta via TechCrunch, Reuters",
+   "lines": [
+    "And Meta AI, its other chatbot?",
+    "Since last December, your chats there can pick your ads. No opt-out.",
+    "Meta says over a billion people use it every month.",
+    "Muse was supposed to be the exception."
+   ]
+  }
+ ]
+}
