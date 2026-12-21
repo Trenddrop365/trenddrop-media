@@ -1,0 +1,132 @@
+{
+ "topic_label": "BY THE NUMBERS \u2022 TOP 3 OPENINGS",
+ "lens": "movies",
+ "voice": "af_heart",
+ "list_total": 3,
+ "countdown": true,
+ "tts_replace": {
+  "CinemaScore": "Cinema Score"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "~$8M",
+   "sub": "SEPARATES THE TOP 3 OPENINGS EVER",
+   "media": {
+    "src": "/home/claude/td/media/doom_vert.jpg",
+    "type": "image",
+    "credit": "Marvel Studios / Disney"
+   },
+   "lines": [
+    "Eight million dollars.",
+    "That's all that separates the three biggest openings ever."
+   ]
+  },
+  {
+   "scene": "3",
+   "big": "$357.1M",
+   "sub": "AVENGERS: ENDGAME \u00b7 2019",
+   "bars": [
+    {
+     "label": "ENDGAME, 2019",
+     "value": 357.1,
+     "text": "$357.1M"
+    }
+   ],
+   "lines": [
+    "Three. Endgame. Three fifty-seven,",
+    "a record that stood for seven years."
+   ]
+  },
+  {
+   "scene": "2",
+   "big": "$360.1M",
+   "sub": "SPIDER-MAN: BRAND NEW DAY \u00b7 JULY 2026",
+   "bars": [
+    {
+     "label": "ENDGAME, 2019",
+     "value": 357.1,
+     "text": "$357.1M"
+    },
+    {
+     "label": "BRAND NEW DAY, JULY",
+     "value": 360.1,
+     "text": "$360.1M"
+    }
+   ],
+   "lines": [
+    "Two. Spider-Man: Brand New Day.",
+    "It beat that by three million this July."
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "$365M",
+   "sub": "AVENGERS: DOOMSDAY \u00b7 SUNDAY ESTIMATE",
+   "bars": [
+    {
+     "label": "ENDGAME, 2019",
+     "value": 357.1,
+     "text": "$357.1M"
+    },
+    {
+     "label": "BRAND NEW DAY, JULY",
+     "value": 360.1,
+     "text": "$360.1M"
+    },
+    {
+     "label": "DOOMSDAY (EST.)",
+     "value": 365,
+     "text": "$365M"
+    }
+   ],
+   "lines": [
+    "One. Avengers: Doomsday.",
+    "Three sixty-five, by Disney's Sunday estimate."
+   ]
+  },
+  {
+   "scene": "grade",
+   "big": "B",
+   "sub": "CINEMASCORE \u00b7 LOWEST FOR ANY AVENGERS",
+   "source": "CinemaScore via Variety",
+   "lines": [
+    "And it got there with a B CinemaScore,",
+    "the lowest any Avengers movie has ever had."
+   ]
+  },
+  {
+   "scene": "lead",
+   "big": "$5M LEAD",
+   "sub": "OVER BRAND NEW DAY",
+   "media": {
+    "src": "/home/claude/td/media/thr_card.png",
+    "type": "post",
+    "credit": "The Hollywood Reporter, Dec 20"
+   },
+   "lines": [
+    "Its lead over Spider-Man? About five million dollars."
+   ]
+  },
+  {
+   "scene": "flip",
+   "big": "MONDAY",
+   "sub": "FINAL COUNT DECIDES THE RECORD",
+   "bars": [
+    {
+     "label": "BRAND NEW DAY",
+     "value": 360.1,
+     "text": "$360.1M"
+    },
+    {
+     "label": "DOOMSDAY (EST.)",
+     "value": 365,
+     "text": "$365M"
+    }
+   ],
+   "lines": [
+    "And Monday's final count could still flip it."
+   ]
+  }
+ ]
+}
