@@ -1,0 +1,100 @@
+{
+ "topic_label": "BY THE NUMBERS \u2022 HARRY POTTER HBO",
+ "lens": "movies",
+ "voice": "af_heart",
+ "list_total": 5,
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "8 HOURS",
+   "sub": "FOR BOOK ONE",
+   "media": {
+    "src": "/home/claude/td/media/lithgow_quote.png",
+    "type": "post",
+    "credit": "CinemaBlend / CBS Mornings",
+    "label": "QUOTE"
+   },
+   "lines": [
+    "Eight hours.",
+    "That's HBO's Harry Potter, for book one."
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "2H 32M",
+   "sub": "THE 2001 MOVIE, WHOLE BOOK",
+   "bars": [
+    {
+     "label": "2001 MOVIE",
+     "value": 152,
+     "text": "2H 32M"
+    }
+   ],
+   "lines": [
+    "One. The movie told it in two and a half."
+   ]
+  },
+  {
+   "scene": "2",
+   "big": "2H 8M",
+   "sub": "EPISODES 1 + 2 ALONE",
+   "bars": [
+    {
+     "label": "2001 MOVIE",
+     "value": 152,
+     "text": "2H 32M"
+    },
+    {
+     "label": "EPISODES 1 + 2",
+     "value": 128,
+     "text": "2H 8M"
+    }
+   ],
+   "lines": [
+    "Two. Episodes one and two: over two hours."
+   ]
+  },
+  {
+   "scene": "3",
+   "big": "DEC 25, 3 A.M.",
+   "media": {
+    "src": "/home/claude/td/media/tvline_card.png",
+    "type": "post",
+    "credit": "TVLine, Dec 1",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "Three. They both drop Christmas Day."
+   ]
+  },
+  {
+   "scene": "4",
+   "big": "FEB 7",
+   "sub": "THE FINALE \u00b7 8 EPISODES",
+   "lines": [
+    "Four. The finale? February seventh."
+   ]
+  },
+  {
+   "scene": "5",
+   "big": "3x",
+   "sub": "THE MOVIE'S RUNTIME",
+   "bars": [
+    {
+     "label": "2001 MOVIE",
+     "value": 152,
+     "text": "2.5 HRS"
+    },
+    {
+     "label": "HBO SEASON 1",
+     "value": 480,
+     "text": "~8 HRS"
+    }
+   ],
+   "lines": [
+    "Five. That's three times the movie.",
+    "So how long is book one now?"
+   ]
+  }
+ ]
+}

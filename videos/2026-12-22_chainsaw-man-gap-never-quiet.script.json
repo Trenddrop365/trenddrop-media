@@ -1,0 +1,58 @@
+{
+ "topic_label": "WORTH THE HYPE? \u2022 CHAINSAW MAN",
+ "lens": "movies",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "4.5 YEARS",
+   "sub": "BETWEEN SEASONS",
+   "media": {
+    "src": "/home/claude/td/media/anitrendz_card.png",
+    "type": "post",
+    "credit": "AniTrendz, Dec 19",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "Four and a half years.",
+    "That's the gap between Chainsaw Man seasons."
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "myth",
+   "big": "IT WENT QUIET",
+   "sub": "#1 IN JAPAN, 2025",
+   "source": "Anime News Network, Outlook Respawn",
+   "lines": [
+    "But it never went quiet.",
+    "Its movie went number one in Japan, ending Demon Slayer's nine-week run."
+   ]
+  },
+  {
+   "scene": "m2",
+   "kind": "fact",
+   "big": "#1 IN THE US",
+   "media": {
+    "src": "/home/claude/td/media/gamesradar_card.png",
+    "type": "post",
+    "credit": "GamesRadar+, Oct 2025",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "Then number one in America too."
+   ]
+  },
+  {
+   "scene": "m3",
+   "kind": "fact",
+   "big": "SUMMER 2027",
+   "sub": "SEASON 2: ASSASSINS ARC",
+   "source": "MAPPA via AniTrendz, Anime Corner",
+   "lines": [
+    "Season two lands next summer.",
+    "So how long was the wait?"
+   ]
+  }
+ ]
+}
