@@ -1,0 +1,95 @@
+{
+ "topic_label": "BY THE NUMBERS • DOOMSDAY",
+ "lens": "movies",
+ "voice": "af_heart",
+ "list_total": 5,
+ "tts_replace": {
+  "Doomsday's": "Doomsday's"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "3 MOVIES",
+   "sub": "$1B IN UNDER A WEEK",
+   "media": {
+    "src": "/home/claude/td/media/deadline_card.png",
+    "type": "post",
+    "credit": "Deadline, Dec 22",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "Only three movies ever made a billion dollars in under a week.",
+    "So why are two of them from this year?"
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "6 DAYS",
+   "sub": "DOOMSDAY: $1.08B",
+   "source": "Deadline, The Numbers",
+   "lines": [
+    "One. Doomsday got there in six days."
+   ]
+  },
+  {
+   "scene": "2",
+   "big": "6 DAYS",
+   "media": {
+    "src": "/home/claude/td/media/wrap_bnd_card.png",
+    "type": "post",
+    "credit": "TheWrap, Aug 4",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "Two. Spider-Man: Brand New Day did it in six days too. That was July."
+   ]
+  },
+  {
+   "scene": "3",
+   "big": "5 DAYS",
+   "sub": "ENDGAME, 2019",
+   "source": "Disney, TheWrap",
+   "lines": [
+    "Three. Endgame's still the fastest. Five days, back in twenty nineteen."
+   ]
+  },
+  {
+   "scene": "4",
+   "big": "DAYS TO $1B",
+   "bars": [
+    {
+     "label": "No Way Home",
+     "value": 12,
+     "text": "12"
+    },
+    {
+     "label": "Infinity War",
+     "value": 11,
+     "text": "11"
+    },
+    {
+     "label": "Endgame",
+     "value": 5,
+     "text": "5"
+    },
+    {
+     "label": "Doomsday",
+     "value": 6,
+     "text": "6"
+    }
+   ],
+   "lines": [
+    "Four. Infinity War needed eleven days. No Way Home needed twelve."
+   ]
+  },
+  {
+   "scene": "5",
+   "big": "7 YEARS",
+   "sub": "THEN 2 IN 5 MONTHS",
+   "lines": [
+    "Five. For seven years, Endgame did it alone.",
+    "Then two in five months. So how rare is a billion in a week?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "topic_label": "WORTH THE HYPE? • THE EXORCIST",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {
+  "Exorcist Three": "Exorcist three"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "$400M",
+   "sub": "FOR 3 EXORCIST MOVIES",
+   "media": {
+    "src": "/home/claude/td/media/wrap_exorcist_card.png",
+    "type": "post",
+    "credit": "TheWrap, 2023",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "Universal paid four hundred million dollars for three Exorcist movies.",
+    "So why is the next one skipping the first?"
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "myth",
+   "big": "BELIEVER PART 2",
+   "media": {
+    "src": "/home/claude/td/media/slashfilm_card.png",
+    "type": "post",
+    "credit": "/Film, May 2024",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "Martyrs isn't a Believer sequel.",
+    "The trilogy was scrapped in twenty twenty-four."
+   ]
+  },
+  {
+   "scene": "m2",
+   "kind": "fact",
+   "big": "$137M",
+   "sub": "BELIEVER, WORLDWIDE",
+   "source": "The Numbers, TheWrap",
+   "bars": [
+    {
+     "label": "Rights deal",
+     "value": 400,
+     "text": "$400M"
+    },
+    {
+     "label": "Believer box office",
+     "value": 137,
+     "text": "$137M"
+    }
+   ],
+   "lines": [
+    "Believer made about a hundred thirty-seven million worldwide.",
+    "The deal behind it cost four hundred."
+   ]
+  },
+  {
+   "scene": "m3",
+   "kind": "fact",
+   "stamp": "TRAILER CLUE",
+   "big": "KINDERMAN",
+   "media": {
+    "src": "/home/claude/td/media/gamesradar_card.png",
+    "type": "post",
+    "credit": "GamesRadar+, Dec 21",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "Trailer two shows a name tag: Kinderman.",
+    "That's the detective from The Exorcist Three. From nineteen ninety."
+   ]
+  },
+  {
+   "scene": "m4",
+   "kind": "fact",
+   "big": "MARCH 12",
+   "sub": "2027 · THEATERS",
+   "source": "GamesRadar+, JoBlo",
+   "lines": [
+    "It's out March twelfth.",
+    "So what did four hundred million actually buy?"
+   ]
+  }
+ ]
+}
