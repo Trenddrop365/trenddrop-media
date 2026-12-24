@@ -1,0 +1,92 @@
+{
+ "topic_label": "BY THE NUMBERS • ZELDA MOVIE",
+ "lens": "movies",
+ "voice": "af_heart",
+ "list_total": 5,
+ "tts_replace": {
+  "Zelda's": "Zelda's",
+  "where'd": "where did"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "12M VIEWS",
+   "sub": "IN 2 DAYS",
+   "media": {
+    "src": "/home/claude/td/media/noa_post.png",
+    "type": "post",
+    "credit": "@NintendoAmerica on X",
+    "label": "POST"
+   },
+   "lines": [
+    "Zelda's movie trailer hit twelve million views in two days.",
+    "So where'd they film it?"
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "MIDDLE-EARTH",
+   "media": {
+    "src": "/home/claude/td/media/gr_card.png",
+    "type": "post",
+    "credit": "GamesRadar+",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "One. New Zealand, at the same spots as Lord of the Rings."
+   ]
+  },
+  {
+   "scene": "2",
+   "big": "6 MONTHS",
+   "sub": "NOV 2025 – APR 2026",
+   "source": "GamesRadar+, Nintendo Life",
+   "lines": [
+    "Two. Six months of shooting. It wrapped in April."
+   ]
+  },
+  {
+   "scene": "3",
+   "big": "3 DATES",
+   "media": {
+    "src": "/home/claude/td/media/gematsu_card.png",
+    "type": "post",
+    "credit": "Gematsu",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "Three. It's had three release dates. Delayed, then moved a week earlier."
+   ]
+  },
+  {
+   "scene": "4",
+   "big": "APR 30, 2027",
+   "sub": "SONY + NINTENDO",
+   "source": "Nintendo, Sony Pictures",
+   "lines": [
+    "Four. It opens April thirtieth. Wes Ball directs."
+   ]
+  },
+  {
+   "scene": "5",
+   "big": "41 YEARS",
+   "sub": "GAME TO LIVE-ACTION FILM",
+   "bars": [
+    {
+     "label": "Mario 1985 → 1993",
+     "value": 8,
+     "text": "8 YRS"
+    },
+    {
+     "label": "Zelda 1986 → 2027",
+     "value": 41,
+     "text": "41 YRS"
+    }
+   ],
+   "lines": [
+    "Five. Mario got a live-action movie eight years after its game. Zelda took forty-one.",
+    "And the trailer?"
+   ]
+  }
+ ]
+}
