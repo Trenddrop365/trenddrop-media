@@ -1,0 +1,72 @@
+{
+ "topic_label": "WORTH THE HYPE? \u2022 HARRY POTTER",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "2035?",
+   "sub": "BOOK 7 ON HBO",
+   "media": {
+    "src": "/home/claude/td/media/hp_still.jpg",
+    "type": "image",
+    "credit": "HBO (trailer still)"
+   },
+   "lines": [
+    "HBO's Harry Potter starts today.",
+    "So why might book seven not land until twenty thirty-five?"
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "myth",
+   "big": "A SEASON A YEAR",
+   "media": {
+    "src": "/home/claude/td/media/gr_crop.png",
+    "type": "post",
+    "credit": "GamesRadar+, Mar 2026",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "A season a year? HBO's boss says it's not going to be annual.",
+    "The show's too big."
+   ]
+  },
+  {
+   "scene": "m2",
+   "kind": "fact",
+   "big": "7 BOOKS",
+   "sub": "AT LEAST 7 SEASONS",
+   "source": "Variety, Dec 16 (estimate)",
+   "lines": [
+    "Seven books means at least seven seasons.",
+    "With eighteen-month gaps, Variety puts book seven in December twenty thirty-five."
+   ]
+  },
+  {
+   "scene": "m3",
+   "kind": "fact",
+   "stamp": "THE CATCH",
+   "big": "9 VS 10",
+   "sub": "YEARS TO BOOK 7",
+   "bars": [
+    {
+     "label": "Films, 2001-2011",
+     "value": 10,
+     "text": "10 YRS"
+    },
+    {
+     "label": "HBO, 2026-2035",
+     "value": 9,
+     "text": "9 YRS"
+    }
+   ],
+   "lines": [
+    "The movies did all seven books in about ten years.",
+    "The remake could take nine, just to get back to the end.",
+    "So when does book seven land?"
+   ]
+  }
+ ]
+}
