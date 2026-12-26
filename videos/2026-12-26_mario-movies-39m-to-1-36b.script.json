@@ -1,0 +1,106 @@
+{
+ "topic_label": "BY THE NUMBERS • MARIO MOVIES",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "$39M",
+   "sub": "MARIO'S FIRST MOVIE, 1993",
+   "media": {
+    "src": "/home/claude/trenddrop-data/longform/2026-12-26/media/og_denofgeek.jpg",
+    "type": "image",
+    "credit": "HOLLYWOOD PICTURES (1993)"
+   },
+   "lines": [
+    "Mario's first movie made thirty-nine million dollars.",
+    "The next one?"
+   ]
+  },
+  {
+   "scene": "n1",
+   "big": "UP TO $48M",
+   "sub": "WHAT IT COST TO MAKE",
+   "source": "Den of Geek, Wikipedia",
+   "lines": [
+    "It cost up to forty-eight million, and never made that back."
+   ]
+  },
+  {
+   "scene": "n1b",
+   "big": "30 YEARS",
+   "media": {
+    "src": "/home/claude/trenddrop-data/longform/2026-12-26/media/t_card_denofgeek.png",
+    "type": "post",
+    "credit": "Den of Geek, Apr 2023",
+    "label": "HEADLINE"
+   },
+   "lines": [
+    "So Nintendo kept Mario out of Hollywood for thirty years."
+   ]
+  },
+  {
+   "scene": "n2",
+   "big": "NEVER $450M",
+   "sub": "BIGGEST GAME MOVIES, 1993-2018",
+   "bars": [
+    {
+     "label": "Lara Croft (2001)",
+     "value": 273,
+     "text": "$273M"
+    },
+    {
+     "label": "Warcraft (2016)",
+     "value": 439,
+     "text": "$439M"
+    }
+   ],
+   "lines": [
+    "For twenty-five years after it,",
+    "no video game movie made even four hundred and fifty million."
+   ]
+  },
+  {
+   "scene": "n3",
+   "big": "$1.36B",
+   "sub": "THE SUPER MARIO BROS. MOVIE (2023)",
+   "source": "The Numbers",
+   "media": {
+    "src": "/home/claude/trenddrop-data/longform/2026-12-26/media/og_pcg_warcraft.jpg",
+    "type": "image",
+    "credit": "UNIVERSAL / ILLUMINATION / NINTENDO"
+   },
+   "lines": [
+    "Then Nintendo helped make its own.",
+    "It made one point three six billion."
+   ]
+  },
+  {
+   "scene": "payoff",
+   "big": "35×",
+   "sub": "SAME PLUMBER",
+   "bars": [
+    {
+     "label": "Mario (1993)",
+     "value": 39,
+     "text": "$39M"
+    },
+    {
+     "label": "Warcraft (2016)",
+     "value": 439,
+     "text": "$439M"
+    },
+    {
+     "label": "Mario (2023)",
+     "value": 1359,
+     "text": "$1.36B"
+    }
+   ],
+   "lines": [
+    "Same plumber. Thirty-five times the money.",
+    "And it all started with this."
+   ]
+  }
+ ]
+}
