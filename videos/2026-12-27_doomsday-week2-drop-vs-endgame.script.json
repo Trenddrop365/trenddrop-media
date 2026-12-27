@@ -1,0 +1,57 @@
+{
+ "topic_label": "WORTH THE HYPE? \u2022 DOOMSDAY",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "\u221267%",
+   "sub": "DOOMSDAY, WEEKEND 2",
+   "media": {"src": "/home/claude/td/media/doom_vert.jpg", "type": "image", "credit": "Marvel Studios / Disney (poster)"},
+   "lines": [
+    "Avengers: Doomsday just fell harder in week two than Endgame did."
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "fact",
+   "big": "FELL HARDER",
+   "source": "TheWrap, Dec 26 (est.) \u2022 ICv2",
+   "bars": [
+    {"label": "Endgame, wknd 2", "value": 59, "text": "\u221259%"},
+    {"label": "Doomsday, wknd 2", "value": 67, "text": "\u221267%"}
+   ],
+   "lines": [
+    "Three hundred sixty-five million opening. About one twenty-two this weekend.",
+    "That's down sixty-seven percent. Endgame fell fifty-nine."
+   ]
+  },
+  {
+   "scene": "m2",
+   "kind": "myth",
+   "big": "FALLING BEHIND",
+   "media": {"src": "/home/claude/td/media/wrap_card.png", "type": "post", "credit": "TheWrap, Dec 26", "label": "HEADLINE"},
+   "lines": [
+    "So it's falling behind Endgame? No."
+   ]
+  },
+  {
+   "scene": "m3",
+   "kind": "fact",
+   "stamp": "THE CATCH",
+   "big": "$642M VS $620M",
+   "sub": "FIRST 10 DAYS",
+   "source": "TheWrap est. \u2022 ICv2, GMA (Endgame)",
+   "bars": [
+    {"label": "Endgame, 10 days", "value": 620, "text": "$620M"},
+    {"label": "Doomsday, 10 days", "value": 642, "text": "$642M"}
+   ],
+   "lines": [
+    "After ten days, Endgame had six hundred twenty million. Doomsday's heading for six forty-two.",
+    "Its first week was Christmas break, so the weekdays made the money early.",
+    "And that's why Avengers: Doomsday just fell harder in week two."
+   ]
+  }
+ ]
+}
