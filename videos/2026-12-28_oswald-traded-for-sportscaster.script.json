@@ -1,0 +1,88 @@
+{
+ "topic_label": "BY THE NUMBERS • OSWALD",
+ "lens": "movies",
+ "voice": "af_heart",
+ "list_total": 5,
+ "tts_replace": {
+  "Favreau": "Favro"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "TRADED FOR A SPORTSCASTER",
+   "media": {
+    "src": "/home/claude/td/media/oswald_paper.jpg",
+    "type": "image",
+    "credit": "Disney+ (Oswald trailer)"
+   },
+   "lines": [
+    "Disney got this rabbit back by trading a sportscaster."
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "LOST IN 1928",
+   "sub": "WALT'S FIRST STAR",
+   "source": "Disney; AP",
+   "lines": [
+    "One. He's Oswald, Walt's first star, lost in 1928."
+   ],
+   "media": {
+    "src": "/home/claude/td/media/oswald_backpack.jpg",
+    "type": "image",
+    "credit": "Disney+ (Oswald trailer)"
+   }
+  },
+  {
+   "scene": "2",
+   "big": "MICKEY",
+   "sub": "DREAMED UP ON THE TRAIN HOME",
+   "source": "The Walt Disney Company",
+   "lines": [
+    "Two. Universal owned him. So on the train home, Walt came up with a mouse he'd own himself."
+   ]
+  },
+  {
+   "scene": "3",
+   "big": "78 YEARS",
+   "sub": "AWAY FROM DISNEY",
+   "bars": [
+    {
+     "label": "Walt had him",
+     "value": 1,
+     "text": "~1 YR"
+    },
+    {
+     "label": "Universal had him",
+     "value": 78,
+     "text": "78 YRS"
+    }
+   ],
+   "lines": [
+    "Three. Oswald stayed with Universal for seventy-eight years."
+   ]
+  },
+  {
+   "scene": "4",
+   "lines": [
+    "Four. In 2006, ABC let Al Michaels go to NBC. Disney's price? Oswald, and all twenty-six of Walt's cartoons."
+   ],
+   "big": "26 SHORTS",
+   "sub": "FOR AL MICHAELS",
+   "source": "ESPN / AP, FEB 2006"
+  },
+  {
+   "scene": "5",
+   "big": "FEB 17",
+   "sub": "JON FAVREAU • DISNEY+",
+   "media": {
+    "src": "/home/claude/td/media/oswald_hat.jpg",
+    "type": "image",
+    "credit": "Disney+ (Oswald trailer)"
+   },
+   "lines": [
+    "Five. Now Jon Favreau is giving him a Disney+ show, February seventeenth. And the price to bring him home?"
+   ]
+  }
+ ]
+}
