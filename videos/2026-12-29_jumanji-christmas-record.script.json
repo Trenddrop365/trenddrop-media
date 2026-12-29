@@ -1,0 +1,24 @@
+{
+ "topic_label": "BY THE NUMBERS • JUMANJI",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {},
+ "scenes": [
+  {"scene": "hook", "big": "$25.9M", "sub": "CHRISTMAS DAY RECORD",
+   "media": {"src": "/home/claude/work/media/ap.png", "type": "post", "credit": "AP, Dec 27, 2026", "label": "HEADLINE"},
+   "lines": ["No movie has ever opened bigger on Christmas Day than Jumanji just did."]},
+  {"scene": "n1", "big": "$56M", "sub": "OPENING WEEKEND, 1 WEEK AFTER DOOMSDAY", "source": "Sunday estimates: AP, Boxoffice Pro",
+   "lines": ["Fifty-six million for the weekend, one week after Avengers: Doomsday."]},
+  {"scene": "n2", "big": "$36M", "sub": "2017: 1 WEEK AFTER STAR WARS",
+   "media": {"src": "/home/claude/work/media/wrap.png", "type": "post", "credit": "TheWrap, 2018", "label": "HEADLINE"},
+   "lines": ["And Jumanji's done this before.", "In 2017, it opened a week after Star Wars, with thirty-six million."]},
+  {"scene": "n3", "big": "11×", "sub": "WELCOME TO THE JUNGLE, 2017", "source": "The Numbers, Box Office Mojo",
+   "bars": [{"label": "Opening weekend", "value": 36.2, "text": "$36M"}, {"label": "Final, US", "value": 404.5, "text": "$404M"}],
+   "lines": ["It finished with four hundred and four million.", "Eleven times that opening."]},
+  {"scene": "n4", "big": "#1", "sub": "OVER STAR WARS, JAN 5-7, 2018",
+   "media": {"src": "/home/claude/work/media/fox.png", "type": "post", "credit": "Fox News, Jan 2018", "label": "HEADLINE"},
+   "lines": ["Two weeks later, it knocked Star Wars off number one."]},
+  {"scene": "loop", "big": "VS DOOMSDAY", "sub": "SAME SETUP, 9 YEARS LATER",
+   "lines": ["Now it's up against Doomsday.", "And it starts with this."]}
+ ]
+}
