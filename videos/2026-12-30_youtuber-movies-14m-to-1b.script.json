@@ -1,0 +1,84 @@
+{
+ "topic_label": "BY THE NUMBERS • YOUTUBE MOVIES",
+ "lens": "movies",
+ "voice": "af_heart",
+ "list_total": 5,
+ "tts_replace": {
+  "Markiplier": "Marki-plier"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "3 YOUTUBERS. UNDER $15M.",
+   "media": {
+    "src": "/home/claude/td/media/yt_blog.jpg",
+    "type": "post",
+    "credit": "YouTube Official Blog"
+   },
+   "lines": [
+    "Three YouTubers made movies this year. Under fifteen million dollars, combined."
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "$3M → $51M",
+   "media": {
+    "src": "/home/claude/td/media/nbc_ironlung.jpg",
+    "type": "post",
+    "credit": "NBC News"
+   },
+   "lines": [
+    "One. Markiplier paid for Iron Lung himself. Three million. It made fifty-one."
+   ]
+  },
+  {
+   "scene": "2",
+   "big": "$10M → $400M",
+   "media": {
+    "src": "/home/claude/td/media/variety_backrooms.jpg",
+    "type": "post",
+    "credit": "Variety"
+   },
+   "lines": [
+    "Two. Kane Parsons, age twenty, made Backrooms for under ten. It made four hundred."
+   ]
+  },
+  {
+   "scene": "3",
+   "big": "$1M → $521M",
+   "sub": "OBSESSION • CURRY BARKER",
+   "source": "The Numbers",
+   "lines": [
+    "Three. Curry Barker's Obsession cost about one million. It made five hundred twenty."
+   ]
+  },
+  {
+   "scene": "4",
+   "big": "~$973M",
+   "sub": "WORLDWIDE, ALL THREE",
+   "bars": [
+    {
+     "label": "What they cost",
+     "value": 14,
+     "text": "$14M"
+    },
+    {
+     "label": "What they made",
+     "value": 973,
+     "text": "$973M"
+    }
+   ],
+   "lines": [
+    "Four. Together, nearly a billion dollars worldwide."
+   ]
+  },
+  {
+   "scene": "5",
+   "big": "70X",
+   "sub": "ALL THREE STARTED ON YOUTUBE",
+   "lines": [
+    "Five. That's seventy times what they cost. And all three started right here."
+   ]
+  }
+ ]
+}
