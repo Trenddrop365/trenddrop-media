@@ -1,0 +1,88 @@
+{
+ "topic_label": "WORTH THE HYPE? • BOX OFFICE 2026",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {
+  "IMAX": "eye-max"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "BEST YEAR SINCE 2019",
+   "sub": "SO WHY THE EMPTY SEATS?",
+   "media": {
+    "src": "/home/claude/td/media/seats_7984191.mp4",
+    "type": "video",
+    "start": 2,
+    "max": 4,
+    "credit": "Tima Miroshnichenko / Pexels"
+   },
+   "lines": [
+    "Theaters just had their best year since 2019. So why are the seats emptier?"
+   ]
+  },
+  {
+   "scene": "m1",
+   "kind": "half",
+   "big": "$10B. NOT $11.4B",
+   "media": {
+    "src": "/home/claude/td/media/axios.jpg",
+    "type": "post",
+    "credit": "Axios"
+   },
+   "lines": [
+    "The box office passed ten billion dollars on December twenty-second. Twenty nineteen made eleven point four."
+   ]
+  },
+  {
+   "scene": "m2",
+   "kind": "myth",
+   "big": "MORE PEOPLE WENT",
+   "sub": "TICKETS SOLD",
+   "bars": [
+    {
+     "label": "2019",
+     "value": 1230,
+     "text": "1.23B"
+    },
+    {
+     "label": "2026 (to Dec 20)",
+     "value": 720,
+     "text": "720M"
+    }
+   ],
+   "source": "The Numbers • EntTelligence",
+   "lines": [
+    "More people went? No. About seven hundred twenty million tickets this year. In twenty nineteen, about one point two billion."
+   ]
+  },
+  {
+   "scene": "m3",
+   "kind": "fact",
+   "big": "$13+ A TICKET",
+   "media": {
+    "src": "/home/claude/td/media/reuters.jpg",
+    "type": "post",
+    "credit": "Reuters"
+   },
+   "lines": [
+    "The money came from pricier tickets and IMAX screens. An adult ticket now averages over thirteen dollars."
+   ]
+  },
+  {
+   "scene": "loop",
+   "big": "FEWER PEOPLE.",
+   "sub": "BIGGER BILLS.",
+   "media": {
+    "src": "/home/claude/td/media/seats_7984177.mp4",
+    "type": "video",
+    "start": 3,
+    "max": 4,
+    "credit": "Tima Miroshnichenko / Pexels"
+   },
+   "lines": [
+    "Fewer people. Bigger bills. And that's how"
+   ]
+  }
+ ]
+}
