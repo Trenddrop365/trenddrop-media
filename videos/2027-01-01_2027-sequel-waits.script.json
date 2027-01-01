@@ -1,0 +1,98 @@
+{
+ "topic_label": "BY THE NUMBERS \u2022 2027 MOVIES",
+ "lens": "movies",
+ "voice": "af_heart",
+ "list_total": 5,
+ "tts_replace": {
+  "Skroob": "Skroob"
+ },
+ "scenes": [
+  {
+   "scene": "hook",
+   "big": "40 YEARS",
+   "media": {
+    "src": "/home/claude/td/media/slash_spaceballs.jpg",
+    "type": "post",
+    "credit": "/Film"
+   },
+   "lines": [
+    "Forty years. That's how long one 2027 sequel took. Which one?"
+   ]
+  },
+  {
+   "scene": "1",
+   "big": "17 YEARS",
+   "sub": "SHREK 5 \u2022 JUNE 30",
+   "source": "AP, Variety",
+   "lines": [
+    "One. Shrek five. Seventeen years since the last Shrek."
+   ]
+  },
+  {
+   "scene": "p2",
+   "big": "#2 \u2022 19 YEARS",
+   "media": {
+    "src": "/home/claude/td/media/dread_mummy.jpg",
+    "type": "post",
+    "credit": "Dread Central"
+   },
+   "lines": [
+    "Two. Brendan Fraser's back in The Mummy. Nineteen years after his last one."
+   ]
+  },
+  {
+   "scene": "p3",
+   "big": "#3 \u2022 20 YEARS",
+   "media": {
+    "src": "/home/claude/td/media/wrap_simpsons.jpg",
+    "type": "post",
+    "credit": "TheWrap"
+   },
+   "lines": [
+    "Three. The Simpsons' second movie. Twenty years after the first."
+   ]
+  },
+  {
+   "scene": "4",
+   "big": "40 YEARS",
+   "sub": "SPACEBALLS: THE NEW ONE \u2022 APR 23",
+   "bars": [
+    {
+     "label": "Shrek",
+     "value": 17,
+     "text": "17"
+    },
+    {
+     "label": "The Mummy",
+     "value": 19,
+     "text": "19"
+    },
+    {
+     "label": "The Simpsons",
+     "value": 20,
+     "text": "20"
+    },
+    {
+     "label": "Spaceballs",
+     "value": 40,
+     "text": "40"
+    }
+   ],
+   "lines": [
+    "Four. Spaceballs. A longer wait than The Mummy and The Simpsons put together."
+   ]
+  },
+  {
+   "scene": "p5",
+   "big": "#5 \u2022 AGE 100",
+   "media": {
+    "src": "/home/claude/td/media/avclub_yogurt.jpg",
+    "type": "post",
+    "credit": "The A.V. Club"
+   },
+   "lines": [
+    "Five. Mel Brooks was sixty for the first one. He's a hundred now. And he's back, for a sequel that took"
+   ]
+  }
+ ]
+}
