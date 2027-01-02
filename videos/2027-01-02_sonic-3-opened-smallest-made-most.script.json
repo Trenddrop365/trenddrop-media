@@ -1,0 +1,26 @@
+{
+ "topic_label": "WORTH THE HYPE? • SONIC MOVIES",
+ "lens": "movies",
+ "voice": "af_heart",
+ "tts_replace": {},
+ "scenes": [
+  {"scene": "hook", "big": "OPENED SMALLEST", "sub": "MADE THE MOST",
+   "media": {"src": "/home/claude/td/media/pcg.jpg", "type": "image", "credit": "Paramount / Sega (via PC Gamer)"},
+   "lines": ["Sonic 3 opened the smallest. It made the most."]},
+  {"scene": "m1", "kind": "myth", "big": "SMALLER START = SMALLER HIT", "sub": "OPENING WEEKEND",
+   "bars": [{"label": "Sonic 2", "value": 72.1, "text": "$72M"}, {"label": "Sonic 3", "value": 60.1, "text": "$60M"}],
+   "source": "The Numbers • Box Office Mojo",
+   "lines": ["Its opening? Sixty million. Sonic 2 opened at seventy-two.", "So a smaller start means a smaller movie? Myth."]},
+  {"scene": "m2", "kind": "fact", "big": "ALMOST 4X ITS OPENING", "sub": "NORTH AMERICA TOTAL",
+   "bars": [{"label": "Sonic 2", "value": 190.9, "text": "$191M"}, {"label": "Sonic 3", "value": 236.1, "text": "$236M"}],
+   "source": "The Numbers",
+   "lines": ["It opened five days before Christmas, and kept selling for weeks.", "Two hundred thirty-six million. The best in the series."]},
+  {"scene": "m3", "kind": "half", "stamp": "THE CATCH", "big": "$89M?", "sub": "SONIC 4 • MARCH 19",
+   "media": {"src": "/home/claude/td/media/eng.jpg", "type": "image", "credit": "Paramount / Sega (via Engadget)"},
+   "source": "Our math: $236M ÷ Sonic 2's 2.6x",
+   "lines": ["Sonic 4 opens in March. No Christmas.", "At Sonic 2's pace, it needs about eighty-nine million to beat that. No Sonic has opened above seventy-two."]},
+  {"scene": "loop", "big": "BACKWARDS", "sub": "THE RECORD HOLDER",
+   "media": {"src": "/home/claude/td/media/voa.jpg", "type": "post", "credit": "VOA"},
+   "lines": ["Because the record holder did it backwards."]}
+ ]
+}
